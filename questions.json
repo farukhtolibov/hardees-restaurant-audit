@@ -1,0 +1,1288 @@
+{
+  "workbook": "Audit TSM 20.09.26.xlsx",
+  "sheets": [
+    "CKE Food Safety Audit",
+    "Score"
+  ],
+  "sections": [
+    {
+      "id": "Section 1",
+      "title": "EXTERIOR CLEANLINESS & MAINTENANCE/ВНЕШНЯЯ ЧИСТОТА И ОБСЛУЖИВАНИЕ",
+      "questions": [
+        {
+          "id": "1.1",
+          "text": "Чистая ли зона мусорного контейнера и крышки закрыты?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 7,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "1.2",
+          "text": "Чистый ли внешний вид здания и хорошо ухожен?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 8,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "1.3",
+          "text": "Работают ли наружные светильники и вывески?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 9,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "1.4",
+          "text": "Чистая ли парковка, хорошо ухожена и свободна от опасностей?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 10,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "1.5",
+          "text": "Чистая ли линия drive-thru, чётко обозначена и свободна от препятствий?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 11,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "1.6",
+          "text": "Чистые, актуальные ли меню DT  и соответствуют стандартам бренда по видимости и точности?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 12,
+          "informational": false,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 2",
+      "title": "DINING & GUEST-FACING AREAS/ЗОНЫ ДЛЯ ПИТАНИЯ И ГОСТЕВАЯ ЗОНА",
+      "questions": [
+        {
+          "id": "2.1",
+          "text": "Чисты ли полы и мусорные контейнеры в столовой, сухие и в хорошем состоянии?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 14,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.2",
+          "text": "Стены и потолки в столовой чисты, без повреждений и накоплений?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 15,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.3",
+          "text": "Чистые ли столы, стулья и кабинки в столовой в хорошем состоянии",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 16,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.4",
+          "text": "В столовой чиста и укомплектована ли стойка с напитками и приправами?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 17,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.5",
+          "text": "Сантехника в туалете в хорошем состоянии без протечек и засоров?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 18,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.6",
+          "text": "Туалеты чистые, укомплектованные и в хорошем состоянии?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 19,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.7",
+          "text": "Чисты, организованы ли стойка и зона POS профессионально, подходят ли для общения с гостями",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 20,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.8",
+          "text": "Встречают ли члены команды гостей быстро и вежливо?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 21,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.9",
+          "text": "Члены команды точно вводят и подтверждают заказы гостей во время транзакции?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 22,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "2.10",
+          "text": "Чистая ли зона площадки, хорошо ухожена и соответствует стандартам бренда по безопасности и внешнему виду?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 23,
+          "informational": false,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 3",
+      "title": "BACK-OF-HOUSE & FOOD SAFETY/ЗАДНЯЯ ЛИНИЯ И ПИЩЕВАЯ БЕЗОПАСНОСТЬ",
+      "questions": [
+        {
+          "id": "3.1",
+          "text": "Есть ли горячая и холодная вода во всех необходимых раковинах?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 25,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.2",
+          "text": "Доступны ли раковины для мытья рук и достаточно ли укомплектованы мылом и полотенцами?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 26,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.3",
+          "text": "Моют ли сотрудники руки, когда это необходимо, и используют ли правильную технику?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 27,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.4",
+          "text": "Правильно ли используются перчатки при работе с готовыми к употреблению продуктами?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 28,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.5",
+          "text": "Есть ли ведра с санитайзером и есть ли в нужной концентрации? Антисептиковые полотенца используются и хранятся правильно.",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 29,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.6",
+          "text": "Правильно ли чистят и хорошо ли ремонтируются ли Slicer/Dicer?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 30,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.7",
+          "text": "Правильно ли настроены раковины или посудомоечные машины?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 31,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.8",
+          "text": "Есть ли рабочий, откалиброванный термометр и используется ли правильно?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 32,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.9",
+          "text": "Чистые ли полы на кухне и в задней линии, чистые, сухие и в хорошем состоянии?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 33,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.10",
+          "text": "Чистые ли стены и потолки на кухне и задней линии, без повреждений и накоплений?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 34,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.11",
+          "text": "Ледогенератор чист и свободен от плесени и мусора?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 35,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.12",
+          "text": "Правильно ли хранятся и маркируются ли химикаты?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 36,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.13",
+          "text": "Все ли поверхности и мелкие предметы, соприкасающиеся с пищей, включая насадки для газировки, ледопроводы, ножи, разделочные доски, встряхивающие шпиндели, чашки для ополаскивания, концы опрыскивателя и столовые приборы — чистыми, дезинфицированными и без остатков и накоплений?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 37,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.14",
+          "text": "Чисто ли оборудование для приготовления и подготовки жира?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 38,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.15",
+          "text": "Может ли ответственный лицо (PIC) объяснить процесс управления маслом для фритюрницы и свободны ли фритюрницы от чрезмерного копчения или загрязнения продукции?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 39,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.16",
+          "text": "Станция для встряхивания чиста и регулярно дезинфицирована?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 40,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.17",
+          "text": "Надлежащим ли образом оборудована и обслуживается станция по приготовлению курицы в панировке вручную",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 41,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.18",
+          "text": "Включают ли приправы и столовые приборы при подготовке заказов?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 42,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.19",
+          "text": "Чисто ли и хорошо укомплектовано ли место с напитками?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 43,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "3.20",
+          "text": "Линия Cook's аккуратная, чистая и организованная",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 44,
+          "informational": false,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 4",
+      "title": "PRODUCT QUALITY & HANDLING/ КАЧЕСТВО ПРОДУКЦИИ И ЭКСПЛУАТАЦИЯ",
+      "questions": [
+        {
+          "id": "4.1",
+          "text": "Хранятся ли сырые и готовые к употреблению продукты для предотвращения перекрёстного загрязнения?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 46,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.2",
+          "text": "Хранят ли продукты для предотвращения загрязнения во время приготовления, хранения и демонстрации?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 47,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.3",
+          "text": "Правильно ли упаковки с продуктами маркированы и датированы?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 48,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.4",
+          "text": "Кг/в тубах ингредиенты маркируются и хранятся в чистых, закрытых контейнерах?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 49,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.5",
+          "text": "Еда готовится только на чистых и дезинфицированных поверхностях, и свободны ли раковины от посуды или других препятствий?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 50,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.6",
+          "text": "Правильно ли рассчитаны нарезанные салаты, помидоры и сыр на столе для задней линии?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 51,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.7",
+          "text": "Поддерживают ли устройства холодного хранения пищу при температуре 41°F или ниже?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 52,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.8",
+          "text": "Обеспечьте температуру холодильника Front Line под прилавком или на выставке",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 53,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.9",
+          "text": "Обеспечьте температуру холодильника на линии готовки",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 54,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.10",
+          "text": "Обеспечьте температуру холодильника",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 55,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.11",
+          "text": "Обеспечьте температуру станции с курицей в панировке вручную",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 56,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.12",
+          "text": "Метод холодного хранения. Станция для курицы в панировке вручную",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 57,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.13",
+          "text": "Поддерживают ли горячие удержания пищу при температуре 135°F или выше?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 58,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.14",
+          "text": "Соответствуют ли температуры готовки минимальным внутренним требованиям?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 59,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.15",
+          "text": "Температура приготовления в жаре (требуется для всех аудитов, даже если заказов нет)",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 60,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.16",
+          "text": "Температура приготовления во фритюрнице (требуется для всех аудитов, даже если заказов нет)",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 61,
+          "informational": true,
+          "autofail": false
+        },
+        {
+          "id": "4.17",
+          "text": "Соблюдаются ли правильные процедуры размораживания?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 62,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.18",
+          "text": "Все потенциально опасные пищевые продукты (PHF) правильно маркированы и находятся ли в пределах одобренного срока годности?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 63,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.19",
+          "text": "Разогреваются ли остатки средств с предыдущего дня до 165°F в течение 2 часов после извлечения из охладителя?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 64,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.20",
+          "text": "Есть ли руководства по сборке сэндвичей на сэндвич-станциях, а повара сопровождают их во время приготовления?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 65,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.21",
+          "text": "Булочки и тосты свежие и правильно приготовленные (не черствые, не подгоревшие и не недостаточно поджаренные)?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 66,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.22",
+          "text": "Все ли приготовленные и хранящиеся продукты на линии и на станции для жарки правильно помечены и выбрасываются согласно стандартам ожидания?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 67,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.23",
+          "text": "Картофель фри хрустящий, золотисто-коричневый и правильно ли солёный?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 68,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.24",
+          "text": "Хранятся ли сумки и приборы на Центральном посту в чистоте, организованном и санитарном порядке?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 69,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "4.25",
+          "text": "Правильно ли идентифицируются сэндвичи с помощью наклеек или одобренной упаковки для подтверждения точности заказа?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 70,
+          "informational": false,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 5",
+      "title": "TEAM MEMBER FOOD SAFETY & SERVICE BEHAVIORS /БЕЗОПАСНОСТЬ ПИЩЕВЫХ ПРОДУКТОВ И ПОВЕДЕНИЕ СОТРУДНИКОВ КОМАНДЫ",
+      "questions": [
+        {
+          "id": "5.1",
+          "text": "Обладает ли ответственный лицо (PIC) знанием распространённых аллергенов?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 72,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.2",
+          "text": "Знает ли PPIC, как обращаться с клиентом с пищевой аллергией?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 73,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.3",
+          "text": "Есть ли хотя бы один сертифицированный менеджер по безопасности пищевых продуктов в штате?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 74,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.4",
+          "text": "Есть ли перчатки в наличии и доступны ли сотрудникам во всех зонах подготовки и обработки еды?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 75,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.5",
+          "text": "Есть ли в ресторане повязки и набор для чистки телесных жидкостей",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 76,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.6",
+          "text": "У сотрудников нет признаков болезни (например, кашель, чихание) и присутствует ли Политика здоровья сотрудников?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 77,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.7",
+          "text": "Соответствуют ли сотрудники требованиям по безопасности внешнего вида пищевых продуктов, таким как ношение сетки для волос, поддержание чистой одежды, избегание украшений и поддержание чистоты и стрижки ногтей?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 78,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.8",
+          "text": "Хранят ли личные вещи (телефоны, напитки и т.д.) подальше от зон приготовления еды?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 79,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.9",
+          "text": "Правильно ли сотрудники упаковывают продукты питания для обеспечения целостности и презентации продукта?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 80,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.10",
+          "text": "Используют ли сотрудники поведение подтверждения заказов для обеспечения точности перед передачей заказов гостям?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 81,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "5.11",
+          "text": "Каждый сотрудник одет соответствующе и сохраняет ли профессиональный имидж?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 82,
+          "informational": false,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 6",
+      "title": "SERVICE EFFICIENCY & GUEST FLOW/ ЭФФЕКТИВНОСТЬ ОБСЛУЖИВАНИЯ И ПОТОК ГОСТЕЙ",
+      "questions": [
+        {
+          "id": "6.1",
+          "text": "Проявляют ли сотрудники чувство срочности и активно управляют потоком гостей, чтобы минимизировать время ожидания?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 84,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.2",
+          "text": "Сотрудники своевременно инициируют заказы и принимают гостей сразу по прибытии?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 85,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.3",
+          "text": "Работает ли таймер drive-thru и виден ли сотрудникам, и соответствует ли среднее время обслуживания стандарту компании (менее 4:00 минут)?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 86,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.4",
+          "text": "В среднем ли время обслуживания в ресторане соответствует стандартам компании (менее 4 минут)?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 87,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.5",
+          "text": "Вручную рассчитать и ввести среднюю внутреннюю скорость обслуживания. (введите в формате MM:SS)",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 88,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.6",
+          "text": "Готовятся ли мобильные, цифровые и доставочные заказы в ожидаемые сроки, при этом персонал активно контролирует и расставляет приоритеты этих заказов?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 89,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.7",
+          "text": "Доступны ли гарнитуры, экраны заказов и принтеры чеков, функциональны и используются ли правильно для поддержки скорости обслуживания?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 90,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.8",
+          "text": "Принимаются ли корректирующие меры в реальном времени, когда возникают узкие места в сервисе (например, когда менеджеры вмешиваются, переназначают роли)?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 91,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "6.9",
+          "text": "Уместны ли уровни персонала и распределение станций для поддержки эффективного обслуживания в наблюдаемые периоды?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 92,
+          "informational": false,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 7",
+      "title": "COMPLIANCE & STANDARDS/ СООТВЕТСТВИЕ И СТАНДАРТЫ",
+      "questions": [
+        {
+          "id": "7.1",
+          "text": "Заполняются ли ежедневные контрольные списки QA и журналы температуры, и принимаются ли корректирующие меры по мере необходимости?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 94,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.2",
+          "text": "Получает ли ресторан ежемесячное обслуживание от сертифицированного поставщика по борьбе с вредителями, и ведётся ли журнал вредителей с документированными услугами и корректирующими мерами?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 95,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.3",
+          "text": "Есть ли последний отчёт инспекции департамента здравоохранения на месте, и все ли указанные нарушения исправлены и задокументированы?",
+          "points": 2.5,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 96,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.4",
+          "text": "Свободен ли объект от мух, муравьёв и других некритических вредителей?",
+          "points": 5.0,
+          "options": [
+            "Yes",
+            "Critical",
+            "N/A"
+          ],
+          "row": 97,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.5",
+          "text": "Проходили ли обучение сотрудников протоколам реагирования на чрезвычайные ситуации?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 98,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.6",
+          "text": "Рассматриваются ли жалобы гостей на неправильные заказы своевременно?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 99,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.7",
+          "text": "Документируются ли проблемы с оборудованием и отслеживаются ли должным образом?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 100,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.8",
+          "text": "Существуют ли практики сокращения отходов и активно ли управляются?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 101,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.9",
+          "text": "Доносятся ли и понимаются ли менеджеры и команда о целях смен, и используется ли совет ROS для поддержки этой коммуникации?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 102,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.10",
+          "text": "Обучаются ли сотрудники и наблюдаются ли при продаже дополнительных или намёков во время сделок, и активно ли продвигаются промо-товары?",
+          "points": 1.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 103,
+          "informational": false,
+          "autofail": false
+        },
+        {
+          "id": "7.11",
+          "text": "Все ли используемые продукты питания (например, белки, булочки, соусы, начинки, гарниры, напитки) закупаются у одобренных поставщиков и продуктов CKE? (Только для информации)",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "No",
+            "N/A"
+          ],
+          "row": 104,
+          "informational": true,
+          "autofail": false
+        }
+      ]
+    },
+    {
+      "id": "Section 8",
+      "title": "AUTOMATIC FAILURE CONDITIONS/ АВТОМАТИЧЕСКИЕ УСЛОВИЯ ПРОВАЛА",
+      "questions": [
+        {
+          "id": "8.1",
+          "text": "Свободен ли ресторан от чрезвычайных ситуаций, связанных с безопасностью пищевых продуктов?",
+          "points": 0.0,
+          "options": [
+            "Yes",
+            "Autofail",
+            "N/A"
+          ],
+          "row": 106,
+          "informational": false,
+          "autofail": true
+        }
+      ]
+    }
+  ],
+  "gradeThresholds": [
+    {
+      "min": 1.0,
+      "grade": "A"
+    },
+    {
+      "min": 0.96,
+      "grade": "A"
+    },
+    {
+      "min": 0.9,
+      "grade": "B"
+    },
+    {
+      "min": 0.82,
+      "grade": "C"
+    },
+    {
+      "min": 0,
+      "grade": "F"
+    }
+  ]
+}
