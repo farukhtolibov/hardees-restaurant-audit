@@ -1,4 +1,4 @@
-const CACHE = 'hardees-audit-v7-raster-pdf';
+const CACHE = 'hardees-audit-v12-history-ru';
 const APP_FILES = ['./', './index.html', './questions.json', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {

@@ -1,23 +1,23 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#b5121b"><meta name="description" content="Мобильное приложение для аудитов ресторанов Hardee's"><link rel="manifest" href="manifest.webmanifest"><title>Hardee's Audit</title><meta name="hardees-audit-version" content="2026.12.25-raster-pdf-1">
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#b5121b"><meta name="description" content="Мобильное приложение для аудитов ресторанов Hardee's"><link rel="manifest" href="manifest.webmanifest"><title>Аудит ресторанов Hardee's</title><meta name="hardees-audit-version" content="2026.12.25-history-management-ru-5">
 <style>
-:root{--red:#b5121b;--ink:#171717;--muted:#69707a;--line:#e6e8eb;--bg:#f5f6f8;--white:#fff;--green:#147a46;--amber:#a86400;--shadow:0 5px 20px #1717170b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.top{background:#171717;color:white;padding:15px max(16px,calc((100vw - 900px)/2));display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}.brand{font-weight:900;letter-spacing:.3px}.brand b{color:#ef3c45}.top small{color:#c8c8c8}.wrap{max-width:900px;margin:auto;padding:18px 14px 100px}.hero{background:linear-gradient(130deg,#191919,#333);color:white;padding:22px;border-radius:18px;margin:4px 0 18px}.hero h1{font-size:24px;margin:0 0 5px}.hero p{margin:0;color:#d0d0d0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat,.card,.qcard{background:white;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow)}.stat strong{font-size:23px;display:block}.stat span,.muted{color:var(--muted);font-size:13px}.card{margin:12px 0}.card h2{font-size:18px;margin:0 0 12px}.field{display:flex;flex-direction:column;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:13px}.field input,.field textarea,.field select,.qcomment{width:100%;border:1px solid #d8dce1;border-radius:10px;padding:11px;background:white;color:var(--ink);min-height:43px}.field textarea,.qcomment{min-height:75px;resize:vertical}.btn{border:0;border-radius:11px;padding:12px 16px;font-weight:750;background:var(--red);color:white}.btn.secondary{background:#f0f1f3;color:#222;border:1px solid #e1e3e6}.btn.dark{background:#191919}.btn.danger{background:#fff0f0;color:#a10d15;border:1px solid #f2c6c9}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.progress{height:8px;background:#eceef0;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;background:var(--red)}.qcard{margin:10px 0;padding:14px}.qid{font-size:12px;color:var(--red);font-weight:850}.qtitle{font-weight:700;margin:4px 0 12px}.opts{display:flex;gap:7px;flex-wrap:wrap}.opts label{border:1px solid #dfe2e6;padding:9px 12px;border-radius:9px;font-weight:650;font-size:13px}.opts input{accent-color:var(--red)}.opts label:has(input:checked){border-color:var(--red);background:#fff2f2;color:#9f1018}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:10px 0}.photos{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.photos img{width:78px;height:78px;object-fit:cover;border-radius:9px;border:1px solid var(--line)}.photoitem{position:relative}.photoitem button{position:absolute;right:-6px;top:-6px;border:0;border-radius:50%;background:#222;color:white;width:22px;height:22px}.upload{display:inline-flex;align-items:center;gap:6px;border:1px dashed #aeb4bb;border-radius:9px;padding:9px 11px;color:#41464d;font-size:13px;font-weight:650}.upload input{display:none}.tabs{display:flex;gap:6px;overflow:auto;margin:10px 0 15px}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:700}.tabs button.active{background:#1b1b1b;color:white;border-color:#1b1b1b}.hidden{display:none!important}.score{display:flex;align-items:center;gap:16px}.score .big{font-size:36px;font-weight:900}.grade{padding:5px 10px;border-radius:7px;background:#f0f1f3;font-weight:900}.finding{border-left:4px solid var(--red);padding:9px 12px;background:#fff7f7;border-radius:0 9px 9px 0;margin:8px 0}.sig{width:100%;height:160px;border:1px dashed #969da5;border-radius:10px;touch-action:none;background:#fff}.footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px max(12px,calc((100vw - 900px)/2));display:flex;gap:8px;z-index:4}.footer button{flex:1}.small{font-size:12px;color:var(--muted)}.history-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.badge{font-size:11px;padding:4px 8px;border-radius:20px;background:#eef0f2}.note{padding:12px;background:#fff8e9;border:1px solid #f2dfb8;border-radius:10px;color:#6f4a0b;font-size:13px}.print-only{display:none}.pdf-result{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pdf-result:empty{display:none}.pdf-result a{display:inline-flex;align-items:center;padding:11px 14px;border-radius:10px;background:#191919;color:#fff;font-weight:750;text-decoration:none}.pdf-result button{border:0;border-radius:10px;padding:11px 14px;background:#f0f1f3;color:#222;font-weight:750}
-@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding-top:24px}.qcard{padding:17px}}
+:root{--red:#b5121b;--ink:#171717;--muted:#69707a;--line:#e6e8eb;--bg:#f5f6f8;--white:#fff;--green:#147a46;--amber:#a86400;--shadow:0 5px 20px #1717170b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.top{background:#171717;color:white;padding:15px max(16px,calc((100vw - 900px)/2));display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}.brand{font-weight:900;letter-spacing:.3px}.brand b{color:#ef3c45}.top small{color:#c8c8c8}.wrap{max-width:900px;margin:auto;padding:18px 14px 100px}.hero{background:linear-gradient(130deg,#191919,#333);color:white;padding:22px;border-radius:18px;margin:4px 0 18px}.hero h1{font-size:24px;margin:0 0 5px}.hero p{margin:0;color:#d0d0d0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat,.card,.qcard{background:white;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow)}.stat strong{font-size:23px;display:block}.stat span,.muted{color:var(--muted);font-size:13px}.card{margin:12px 0}.card h2{font-size:18px;margin:0 0 12px}.field{display:flex;flex-direction:column;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:13px}.field input,.field textarea,.field select,.qcomment{width:100%;border:1px solid #d8dce1;border-radius:10px;padding:11px;background:white;color:var(--ink);min-height:43px}.field textarea,.qcomment{min-height:75px;resize:vertical}.btn{border:0;border-radius:11px;padding:12px 16px;font-weight:750;background:var(--red);color:white}.btn.secondary{background:#f0f1f3;color:#222;border:1px solid #e1e3e6}.btn.dark{background:#191919}.btn.danger{background:#fff0f0;color:#a10d15;border:1px solid #f2c6c9}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.progress{height:8px;background:#eceef0;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;background:var(--red)}.qcard{margin:10px 0;padding:14px}.qid{font-size:12px;color:var(--red);font-weight:850}.qtitle{font-weight:700;margin:4px 0 12px}.opts{display:flex;gap:7px;flex-wrap:wrap}.opts label{border:1px solid #dfe2e6;padding:9px 12px;border-radius:9px;font-weight:650;font-size:13px}.opts input{accent-color:var(--red)}.opts label:has(input:checked){border-color:var(--red);background:#fff2f2;color:#9f1018}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:10px 0}.photos{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.photos img{width:78px;height:78px;object-fit:cover;border-radius:9px;border:1px solid var(--line)}.photoitem{position:relative}.photoitem button{position:absolute;right:-6px;top:-6px;border:0;border-radius:50%;background:#222;color:white;width:22px;height:22px}.upload{display:inline-flex;align-items:center;gap:6px;border:1px dashed #aeb4bb;border-radius:9px;padding:9px 11px;color:#41464d;font-size:13px;font-weight:650}.upload input{display:none}.tabs{display:flex;gap:6px;overflow:auto;margin:10px 0 15px}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:700}.tabs button.active{background:#1b1b1b;color:white;border-color:#1b1b1b}.hidden{display:none!important}.score{display:flex;align-items:center;gap:16px}.score .big{font-size:36px;font-weight:900}.grade{padding:5px 10px;border-radius:7px;background:#f0f1f3;font-weight:900}.finding{border-left:4px solid var(--red);padding:9px 12px;background:#fff7f7;border-radius:0 9px 9px 0;margin:8px 0}.sig{width:100%;height:160px;border:1px dashed #969da5;border-radius:10px;touch-action:none;background:#fff}.footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px max(12px,calc((100vw - 900px)/2));display:flex;gap:8px;z-index:4}.footer button{flex:1}.small{font-size:12px;color:var(--muted)}.history-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.history-info{flex:1;min-width:0}.history-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.history-actions .btn{padding:9px 11px;font-size:12px}.history-filter-hint{font-size:12px;color:var(--muted);margin-top:-4px}.badge{font-size:11px;padding:4px 8px;border-radius:20px;background:#eef0f2}.note{padding:12px;background:#fff8e9;border:1px solid #f2dfb8;border-radius:10px;color:#6f4a0b;font-size:13px}.print-only{display:none}.pdf-result{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pdf-result:empty{display:none}.pdf-result a{display:inline-flex;align-items:center;padding:11px 14px;border-radius:10px;background:#191919;color:#fff;font-weight:750;text-decoration:none}.pdf-result button{border:0;border-radius:10px;padding:11px 14px;background:#f0f1f3;color:#222;font-weight:750}
+@media(max-width:560px){.history-item{align-items:stretch;flex-direction:column}.history-actions{justify-content:flex-start}.history-actions .btn{flex:1 1 auto}}@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding-top:24px}.qcard{padding:17px}}
 @media print{body{background:white;font-size:11px}.top,.footer,.no-print,.tabs,.actions{display:none!important}.wrap{max-width:none;padding:0}.hero{background:white;color:black;border:0;padding:0}.hero p{color:#333}.card,.qcard{box-shadow:none;break-inside:avoid;border:1px solid #ddd}.print-only{display:block}.photos img{width:90px;height:90px}.qcard{margin:5px 0;padding:8px}.field{margin:4px 0}.sig{height:90px}.report-head{display:flex;justify-content:space-between;border-bottom:2px solid #b5121b;padding-bottom:10px;margin-bottom:10px}}
 </style></head><body>
-<header class="top"><div><div class="brand">HARD<strong>EE'S</strong> <b>AUDIT</b></div><small>Restaurant Operations • Audit tool</small></div><button class="btn secondary no-print" id="installBtn" style="display:none">Установить</button></header>
+<header class="top"><div><div class="brand">HARDEE'S <b>АУДИТ</b></div><small>Контроль стандартов и качества ресторанов</small></div><button class="btn secondary no-print" id="installBtn" style="display:none">Установить</button></header>
 <main class="wrap" id="app">
 <section id="home"><div class="hero"><h1>Аудит ресторана</h1><p>Проверяйте стандарты, фиксируйте нарушения фотографиями и формируйте отчёт.</p></div><div class="grid"><div class="stat"><strong id="totalAudits">0</strong><span>Всего аудитов на устройстве</span></div><div class="stat"><strong id="draftAudits">0</strong><span>Черновики</span></div></div><div class="actions"><button class="btn" id="newAudit">＋ Новый аудит</button><button class="btn secondary" id="historyBtn">История аудитов</button></div><div class="card"><h2>Последние аудиты</h2><div id="recentList" class="muted">Пока нет сохранённых аудитов.</div></div><div class="note">Важно: данные, подписи и фотографии хранятся в памяти этого браузера на этом устройстве. Автоматической синхронизации между телефонами нет. Не очищайте данные браузера, пока не экспортировали резервную копию.</div></section>
-<section id="editor" class="hidden"><div class="section-head"><div><div class="muted" id="auditStatus">Черновик</div><h2 id="editorTitle" style="margin:2px 0">Новый аудит</h2></div><button class="btn secondary no-print" id="backHome">Закрыть</button></div><div class="card no-print"><div class="grid"><div class="field"><label>Ресторан</label><select id="restaurant"><option>HRD TSM</option><option>Chimgan</option><option>Koratash</option><option>Seoul Moon</option><option>C1</option></select></div><div class="field"><label>Дата аудита</label><input type="date" id="auditDate"></div><div class="field"><label>Аудитор</label><input id="auditor" placeholder="ФИО аудитора"></div><div class="field"><label>Дежурный менеджер</label><input id="manager" placeholder="ФИО менеджера"></div></div><div class="field"><label>Дополнительная информация / Cost center</label><input id="metaNote" placeholder="Необязательно"></div></div><div class="grid" id="liveStats"><div class="stat"><strong id="liveScore">—</strong><span>Текущая оценка</span></div><div class="stat"><strong id="liveGrade">—</strong><span>Оценка</span></div><div class="stat"><strong id="answered">0 / 93</strong><span>Заполнено пунктов</span></div><div class="stat"><strong id="failed">0</strong><span>Замечания</span></div></div><div class="progress"><i id="allProgress" style="width:0%"></i></div><div class="tabs no-print" id="sectionTabs"></div><div id="questionArea"></div>
+<section id="editor" class="hidden"><div class="section-head"><div><div class="muted" id="auditStatus">Черновик</div><h2 id="editorTitle" style="margin:2px 0">Новый аудит</h2></div><button class="btn secondary no-print" id="backHome">Закрыть</button></div><div class="card no-print"><div class="grid"><div class="field"><label>Ресторан</label><select id="restaurant"><option>HRD TSM</option><option>Chimgan</option><option>Koratash</option><option>Seoul Moon</option><option>C1</option></select></div><div class="field"><label>Дата аудита</label><input type="date" id="auditDate"></div><div class="field"><label>Аудитор</label><input id="auditor" placeholder="ФИО аудитора"></div><div class="field"><label>Дежурный менеджер</label><input id="manager" placeholder="ФИО менеджера"></div></div><div class="field"><label>Дополнительная информация / Код затрат</label><input id="metaNote" placeholder="Необязательно"></div></div><div class="grid" id="liveStats"><div class="stat"><strong id="liveScore">—</strong><span>Текущая оценка</span></div><div class="stat"><strong id="liveGrade">—</strong><span>Оценка</span></div><div class="stat"><strong id="answered">0 / 93</strong><span>Заполнено пунктов</span></div><div class="stat"><strong id="failed">0</strong><span>Замечания</span></div></div><div class="progress"><i id="allProgress" style="width:0%"></i></div><div class="tabs no-print" id="sectionTabs"></div><div id="questionArea"></div>
 <div class="card" id="summaryCard"><h2>Итог аудита</h2><div class="score"><div class="big" id="summaryScore">—</div><div><div class="grade" id="summaryGrade">—</div><div class="small" id="summaryPoints"></div></div></div><div id="sectionScores"></div><div id="findings"></div></div>
 <div class="card no-print"><h2>Подтверждение дежурного менеджера</h2><p class="small">Менеджер подтверждает, что ознакомился с результатами аудита и замечаниями.</p><div class="field"><label>ФИО менеджера</label><input id="signerName" placeholder="ФИО менеджера"></div><canvas class="sig" id="signature"></canvas><div class="actions"><button class="btn secondary" id="clearSign">Очистить подпись</button><span class="small" id="signState">Подпись не добавлена</span></div><div class="small">Эта подпись является подтверждением внутри приложения, а не сертифицированной электронной подписью.</div></div>
 <div class="card no-print"><h2>Отправка отчёта</h2><div class="field"><label>Адреса получателей (через запятую)</label><textarea id="recipients" placeholder="manager@example.com, operations@example.com"></textarea></div><div class="field"><label>Тема письма</label><input id="mailSubject" value="Результаты аудита ресторана"></div><div class="actions"><button class="btn" id="printReport">Сформировать PDF</button><button class="btn secondary" id="emailDraft">Подготовить письмо</button></div><div id="pdfResult" class="pdf-result" aria-live="polite"></div><p class="small">После формирования нажмите «Открыть PDF» или «Поделиться PDF». На iPhone в меню «Поделиться» выберите «Сохранить в Файлы».</p></div>
 <div class="actions no-print"><button class="btn secondary" id="saveDraft">Сохранить черновик</button><button class="btn dark" id="finalize">Завершить аудит</button></div><div class="print-only"><h3>Подпись дежурного менеджера</h3><div id="printedSigner"></div><img id="printedSignature" style="max-width:260px;max-height:100px"></div>
 </section>
-<section id="history" class="hidden"><div class="section-head"><h2>История аудитов</h2><button class="btn secondary" id="historyBack">Назад</button></div><div class="field"><input id="historySearch" placeholder="Поиск по ресторану или аудитору"></div><div id="historyList" class="card"></div><div class="actions"><button class="btn secondary" id="exportBackup">Экспорт резервной копии</button><label class="upload">Импорт копии<input type="file" id="importBackup" accept="application/json"></label></div></section>
-<section id="settings" class="hidden"><h2>Настройки и управление аудитом</h2><div class="note">Изменения применяются на этом устройстве. Перед серьёзным редактированием экспортируйте резервную копию в разделе «История».</div><div class="card"><h2>Рестораны</h2><p class="small">Добавляйте, переименовывайте или удаляйте рестораны — по одному названию в строке. Удаление из списка не удаляет уже сохранённые аудиты.</p><div class="field"><label>Список ресторанов</label><textarea id="restaurantSettings" rows="7"></textarea></div></div><div class="card"><h2>Получатели отчётов</h2><div class="field"><label>Email по умолчанию (через запятую или точку с запятой)</label><textarea id="recipientSettings" rows="3"></textarea></div><div class="field"><label>Тема письма</label><input id="subjectSettings" value="Результаты аудита ресторана"></div></div><div class="card"><h2>Разделы и вопросы аудита</h2><p class="small">Полный редактор структуры: названия разделов, тексты вопросов, порядок, варианты ответов, вес баллов и признак Autofail. Формат JSON. После изменения приложение проверит структуру перед сохранением.</p><div class="actions"><button class="btn secondary" id="downloadQuestions">Экспортировать структуру JSON</button><label class="upload">Импортировать JSON<input type="file" id="uploadQuestions" accept="application/json"></label></div><div class="field"><label>Редактор структуры аудита (JSON)</label><textarea id="questionsEditor" rows="16" spellcheck="false" style="font-family:ui-monospace,monospace;font-size:12px"></textarea></div><div class="actions"><button class="btn secondary" id="formatQuestions">Проверить и форматировать JSON</button><button class="btn danger" id="resetQuestions">Вернуть исходные вопросы</button></div></div><div class="card"><h2>Правила оценки</h2><p class="small">Пороги Grade задаются в процентах. Autofail — отдельный признак в вопросе (поле autofail: true).</p><div class="field"><label>Пороги Grade (JSON, от максимального к минимальному)</label><textarea id="gradeSettings" rows="5" spellcheck="false">{"A":100,"B":90,"C":82,"F":0}</textarea></div></div><div class="card"><h2>Данные и резервное копирование</h2><p class="small">Аудиты, фотографии и подписи хранятся локально в браузере. Экспортируйте резервную копию перед очисткой данных или переносом на другой телефон.</p><div class="actions"><button class="btn secondary" id="settingsBackup">Скачать резервную копию</button></div></div><div class="actions"><button class="btn" id="saveSettings">Сохранить все настройки</button><button class="btn secondary" id="settingsBack">Назад</button></div></section>
+<section id="history" class="hidden"><div class="section-head"><h2>История аудитов</h2><button class="btn secondary" id="historyBack">Назад</button></div><div class="field"><label for="historySearch">Поиск по ресторану, аудитору или дате</label><input id="historySearch" placeholder="Введите название, имя или дату"></div><div class="field"><label for="historyRestaurantFilter">Фильтр по ресторану</label><select id="historyRestaurantFilter"><option value="">Все рестораны</option></select></div><div id="historyList" class="card"></div><div class="actions"><button class="btn secondary" id="exportBackup">Экспорт резервной копии</button><label class="upload">Импорт копии<input type="file" id="importBackup" accept="application/json"></label></div></section>
+<section id="settings" class="hidden"><h2>Настройки и управление аудитом</h2><div class="note">Изменения применяются на этом устройстве. Перед серьёзным редактированием экспортируйте резервную копию в разделе «История».</div><div class="card"><h2>Рестораны</h2><p class="small">Добавляйте, переименовывайте или удаляйте рестораны — по одному названию в строке. Удаление из списка не удаляет уже сохранённые аудиты.</p><div class="field"><label>Список ресторанов</label><textarea id="restaurantSettings" rows="7"></textarea></div></div><div class="card"><h2>Получатели отчётов</h2><div class="field"><label>Email по умолчанию (через запятую или точку с запятой)</label><textarea id="recipientSettings" rows="3"></textarea></div><div class="field"><label>Тема письма</label><input id="subjectSettings" value="Результаты аудита ресторана"></div></div><div class="card"><h2>Разделы и вопросы аудита</h2><p class="small">Полный редактор структуры: названия разделов, тексты вопросов, порядок, варианты ответов, вес баллов и признак Autofail. Формат JSON. После изменения приложение проверит структуру перед сохранением.</p><div class="actions"><button class="btn secondary" id="downloadQuestions">Экспортировать структуру JSON</button><label class="upload">Импортировать JSON<input type="file" id="uploadQuestions" accept="application/json"></label></div><div class="field"><label>Редактор структуры аудита (JSON)</label><textarea id="questionsEditor" rows="16" spellcheck="false" style="font-family:ui-monospace,monospace;font-size:12px"></textarea></div><div class="actions"><button class="btn secondary" id="formatQuestions">Проверить и форматировать JSON</button><button class="btn danger" id="resetQuestions">Вернуть исходные вопросы</button></div></div><div class="card"><h2>Правила оценки</h2><p class="small">Пороги оценок задаются в процентах. Автоматический провал включается отдельным признаком в вопросе.</p><div class="field"><label>Пороги оценок (JSON, от максимального к минимальному)</label><textarea id="gradeSettings" rows="5" spellcheck="false">{"A":100,"B":90,"C":82,"F":0}</textarea></div></div><div class="card"><h2>Данные и резервное копирование</h2><p class="small">Аудиты, фотографии и подписи хранятся локально в браузере. Экспортируйте резервную копию перед очисткой данных или переносом на другой телефон.</p><div class="actions"><button class="btn secondary" id="settingsBackup">Скачать резервную копию</button></div></div><div class="actions"><button class="btn" id="saveSettings">Сохранить все настройки</button><button class="btn secondary" id="settingsBack">Назад</button></div></section>
 </main><nav class="footer no-print"><button class="btn secondary" id="navHome">Главная</button><button class="btn secondary" id="navHistory">История</button><button class="btn secondary" id="navSettings">Настройки</button></nav>
-<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=7');</script>
+<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=11');</script>
 <script>
 const DB='hardees-audit-db', STORE='audits', SETTINGS='hardees-audit-settings'; let db, current=null, activeSection=0, deferredPrompt=null, questionsData=null;
 async function loadQuestions(){if(window.AUDIT_DATA) return window.AUDIT_DATA; const r=await fetch('questions.json'); return await r.json()}
@@ -33,23 +33,77 @@ function blankAudit(){return {id:newId(),restaurant:'HRD TSM',date:new Date().to
 function show(id){['home','editor','history','settings'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo(0,0)}
 function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function allQuestions(){return questionsData.sections.flatMap(s=>s.questions.map(q=>({...q,sectionId:s.id,sectionTitle:s.title})))}
+function answerLabel(value){return ({Yes:'Да',No:'Нет','N/A':'Не применимо',Critical:'Критическое нарушение',Autofail:'Автоматический провал'})[value]||String(value||'Не заполнено')}
+function gradeLabel(value){return value==='RED'?'Автоматический провал':String(value||'—')}
+function russianOnly(value){const text=String(value??'').trim();if(text.includes('/')){const parts=text.split('/').map(x=>x.trim()).filter(Boolean);const ru=parts.filter(x=>/[А-Яа-яЁё]/.test(x));if(ru.length)return ru[ru.length-1];}return text;}
+function sectionDisplayId(value){return String(value??'').replace(/^Section\s+/i,'Раздел '); }
+
 function calc(){let earned=0,possible=0,done=0,failed=0,autofail=false;const sec=[];for(const s of questionsData.sections){let e=0,p=0;for(const q of s.questions){const a=current.answers[q.row];if(a)done++;if(q.autofail&&a==='Autofail')autofail=true;if(q.points>0){p+=q.points;if(a==='Yes'||a==='N/A')e+=q.points;if(a&&a!=='Yes'&&a!=='N/A')failed++;}}earned+=e;possible+=p;sec.push({name:s.id,title:s.title,e,p,pct:p?e/p*100:0})}const pct=possible?earned/possible:0;let gr=defaultSettings().grades||{A:100,B:90,C:82,F:0};let grade=pct>=gr.A?'A':pct>=gr.B?'B':pct>=gr.C?'C':'F';if(autofail)grade='RED';return {earned,possible,pct:pct*100,grade,done,failed,autofail,sec}}
 function saveSoon(){if(!current)return;putAudit().then(updateStats).catch(console.error)}
 let saveTimer;function scheduleSave(){clearTimeout(saveTimer);saveTimer=setTimeout(saveSoon,350)}
 function openAudit(a){current=JSON.parse(JSON.stringify(a));activeSection=0;fillMeta();renderTabs();renderQuestions();updateScore();show('editor')}
 function fillMeta(){let rs=defaultSettings().restaurants;let sel=document.getElementById('restaurant');sel.innerHTML=rs.map(x=>`<option>${escapeHtml(x)}</option>`).join('')+`<option value="__custom">+ Другой ресторан</option>`;if(!rs.includes(current.restaurant)){sel.insertAdjacentHTML('beforeend',`<option selected>${escapeHtml(current.restaurant)}</option>`)}sel.value=current.restaurant;document.getElementById('auditDate').value=current.date;document.getElementById('auditor').value=current.auditor;document.getElementById('manager').value=current.manager;document.getElementById('metaNote').value=current.note;document.getElementById('signerName').value=current.signerName||current.manager||'';document.getElementById('recipients').value=defaultSettings().recipients;document.getElementById('auditStatus').textContent=current.status==='final'?'Завершён':'Черновик';document.getElementById('editorTitle').textContent=current.restaurant+' • '+current.date;document.getElementById('signature').dataset.dirty='';drawSignature();}
 function readMeta(){current.restaurant=document.getElementById('restaurant').value;current.date=document.getElementById('auditDate').value;current.auditor=document.getElementById('auditor').value;current.manager=document.getElementById('manager').value;current.note=document.getElementById('metaNote').value;current.signerName=document.getElementById('signerName').value;}
-function renderTabs(){let el=document.getElementById('sectionTabs');el.innerHTML=questionsData.sections.map((s,i)=>`<button class="${i===activeSection?'active':''}" data-i="${i}">${escapeHtml(s.id)}</button>`).join('');el.querySelectorAll('button').forEach(b=>b.onclick=()=>{readMeta();activeSection=+b.dataset.i;renderTabs();renderQuestions();window.scrollTo(0,0)})}
-function renderQuestions(){let s=questionsData.sections[activeSection];document.getElementById('questionArea').innerHTML=`<div class="section-head"><div><div class="muted">${escapeHtml(s.id)}</div><h2 style="font-size:17px;margin:2px 0">${escapeHtml(s.title)}</h2></div><span class="badge">${activeSection+1} / ${questionsData.sections.length}</span></div>`+s.questions.map(q=>{let val=current.answers[q.row]||'',photos=(current.photos[q.row]||[]).map(p=>typeof p==='string'?{data:p,takenAt:null}:p);return `<article class="qcard" data-row="${q.row}"><div class="qid">${escapeHtml(q.id)} ${q.points===0?'<span class="badge">Информационный пункт</span>':`<span class="badge">Вес: ${q.points} балл.</span>`}</div><div class="qtitle">${escapeHtml(q.text)}</div><div class="opts">${q.options.map(o=>`<label><input type="radio" name="q${q.row}" value="${o}" ${val===o?'checked':''}> ${o==='N/A'?'N/A':o}</label>`).join('')}</div><div class="field"><label>Комментарий аудитора</label><textarea class="qcomment" placeholder="Опишите замечание или комментарий...">${escapeHtml(current.comments[q.row]||'')}</textarea></div><div class="qmeta"><span>${q.points>0?'Баллы учитываются в итоговой оценке':'Не влияет на итоговую оценку'}</span><span>${photos.length} фото</span></div><div class="photos">${photos.map((ph,i)=>`<div class="photoitem"><img src="${ph.data}" alt="Фото ${i+1}"><div class="small">${ph.takenAt?'Снято: '+new Date(ph.takenAt).toLocaleString('ru-RU'):'Время не записано (старое фото)'}</div><button type="button" data-remove="${i}" aria-label="Удалить фото">×</button></div>`).join('')}</div><label class="upload">📷 Добавить фото<input type="file" accept="image/*" capture="environment" multiple></label></article>`}).join('')+`<div class="actions no-print"><button class="btn secondary" id="prevSection" ${activeSection===0?'disabled':''}>← Предыдущий раздел</button><button class="btn" id="nextSection">${activeSection===questionsData.sections.length-1?'К итогам':'Следующий раздел →'}</button></div>`;
+function renderTabs(){let el=document.getElementById('sectionTabs');el.innerHTML=questionsData.sections.map((s,i)=>`<button class="${i===activeSection?'active':''}" data-i="${i}">${escapeHtml(sectionDisplayId(s.id))}</button>`).join('');el.querySelectorAll('button').forEach(b=>b.onclick=()=>{readMeta();activeSection=+b.dataset.i;renderTabs();renderQuestions();window.scrollTo(0,0)})}
+function renderQuestions(){let s=questionsData.sections[activeSection];document.getElementById('questionArea').innerHTML=`<div class="section-head"><div><div class="muted">${escapeHtml(sectionDisplayId(s.id))}</div><h2 style="font-size:17px;margin:2px 0">${escapeHtml(russianOnly(s.title))}</h2></div><span class="badge">${activeSection+1} / ${questionsData.sections.length}</span></div>`+s.questions.map(q=>{let val=current.answers[q.row]||'',photos=(current.photos[q.row]||[]).map(p=>typeof p==='string'?{data:p,takenAt:null}:p);return `<article class="qcard" data-row="${q.row}"><div class="qid">${escapeHtml(q.id)} ${q.points===0?'<span class="badge">Информационный пункт</span>':`<span class="badge">Вес: ${q.points} балл.</span>`}</div><div class="qtitle">${escapeHtml(q.text)}</div><div class="opts">${q.options.map(o=>`<label><input type="radio" name="q${q.row}" value="${o}" ${val===o?'checked':''}> ${escapeHtml(answerLabel(o))}</label>`).join('')}</div><div class="field"><label>Комментарий аудитора</label><textarea class="qcomment" placeholder="Опишите замечание или комментарий...">${escapeHtml(current.comments[q.row]||'')}</textarea></div><div class="qmeta"><span>${q.points>0?'Баллы учитываются в итоговой оценке':'Не влияет на итоговую оценку'}</span><span>${photos.length} фото</span></div><div class="photos">${photos.map((ph,i)=>`<div class="photoitem"><img src="${ph.data}" alt="Фото ${i+1}"><div class="small">${ph.takenAt?'Снято: '+new Date(ph.takenAt).toLocaleString('ru-RU'):'Время не записано (старое фото)'}</div><button type="button" data-remove="${i}" aria-label="Удалить фото">×</button></div>`).join('')}</div><label class="upload">📷 Добавить фото<input type="file" accept="image/*" capture="environment" multiple></label></article>`}).join('')+`<div class="actions no-print"><button class="btn secondary" id="prevSection" ${activeSection===0?'disabled':''}>← Предыдущий раздел</button><button class="btn" id="nextSection">${activeSection===questionsData.sections.length-1?'К итогам':'Следующий раздел →'}</button></div>`;
 let area=document.getElementById('questionArea');area.querySelectorAll('.qcard').forEach(card=>{let row=card.dataset.row;card.querySelectorAll('input[type=radio]').forEach(inp=>inp.onchange=()=>{current.answers[row]=inp.value;updateScore();scheduleSave()});card.querySelector('textarea').oninput=e=>{current.comments[row]=e.target.value;scheduleSave()};card.querySelector('input[type=file]').onchange=async e=>{let files=[...e.target.files];for(let f of files){let takenAt=new Date().toISOString();let data=await resizeImage(f,takenAt);current.photos[row]??=[];current.photos[row].push({data,takenAt})}renderQuestions();updateScore();scheduleSave()};card.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{current.photos[row].splice(+b.dataset.remove,1);renderQuestions();scheduleSave()})});document.getElementById('prevSection').onclick=()=>{readMeta();activeSection=Math.max(0,activeSection-1);renderTabs();renderQuestions();window.scrollTo(0,0)};document.getElementById('nextSection').onclick=()=>{readMeta();if(activeSection<questionsData.sections.length-1){activeSection++;renderTabs();renderQuestions();window.scrollTo(0,0)}else document.getElementById('summaryCard').scrollIntoView({behavior:'smooth'})};}
 function resizeImage(file,takenAt){return new Promise((res,rej)=>{const img=new Image(),url=URL.createObjectURL(file);img.onload=()=>{let max=1500,scale=Math.min(1,max/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);let ctx=c.getContext('2d');ctx.drawImage(img,0,0,c.width,c.height);let label='Снято: '+new Date(takenAt).toLocaleString('ru-RU');let fs=Math.max(18,Math.round(c.width*.022));ctx.font=`bold ${fs}px Arial`;let pad=Math.round(fs*.55),h=fs+pad*2;ctx.fillStyle='rgba(0,0,0,.68)';ctx.fillRect(0,c.height-h,c.width,h);ctx.fillStyle='#fff';ctx.textBaseline='middle';ctx.fillText(label,pad,c.height-h/2);URL.revokeObjectURL(url);res(c.toDataURL('image/jpeg',.82))};img.onerror=rej;img.src=url})}
 function photoData(p){return typeof p==='string'?p:p.data}
 function photoTime(p){return typeof p==='string'?null:p.takenAt}
-function updateScore(){let c=calc();document.getElementById('liveScore').textContent=c.pct.toFixed(1)+'%';document.getElementById('liveGrade').textContent=c.grade;document.getElementById('answered').textContent=c.done+' / '+allQuestions().length;document.getElementById('failed').textContent=c.failed+(c.autofail?' + Autofail':'');document.getElementById('allProgress').style.width=(c.done/allQuestions().length*100)+'%';document.getElementById('summaryScore').textContent=c.pct.toFixed(1)+'%';document.getElementById('summaryGrade').textContent=c.grade;document.getElementById('summaryPoints').textContent=`${c.earned.toFixed(1)} из ${c.possible.toFixed(1)} баллов`;document.getElementById('sectionScores').innerHTML=c.sec.map(s=>`<div class="qmeta"><span><b>${escapeHtml(s.name)}</b> · ${escapeHtml(s.title.split('/')[0])}</span><b>${s.p?s.pct.toFixed(1)+'%':'—'} (${s.e.toFixed(1)}/${s.p.toFixed(1)})</b></div><div class="progress"><i style="width:${s.p?s.pct:0}%"></i></div>`).join('');let bad=allQuestions().filter(q=>{let a=current.answers[q.row];return a&&a!=='Yes'&&a!=='N/A'});document.getElementById('findings').innerHTML=bad.length?'<h3>Выявленные замечания</h3>'+bad.map(q=>`<div class="finding"><b>${escapeHtml(q.id)}.</b> ${escapeHtml(q.text)}<div class="small">Ответ: ${escapeHtml(current.answers[q.row])} · ${escapeHtml(current.comments[q.row]||'Комментарий не добавлен')}</div></div>`).join(''):'<p class="muted">Пока замечаний нет.</p>';scheduleSave()}
+function updateScore(){let c=calc();document.getElementById('liveScore').textContent=c.pct.toFixed(1)+'%';document.getElementById('liveGrade').textContent=gradeLabel(c.grade);document.getElementById('answered').textContent=c.done+' / '+allQuestions().length;document.getElementById('failed').textContent=c.failed+(c.autofail?' + Автоматический провал':'');document.getElementById('allProgress').style.width=(c.done/allQuestions().length*100)+'%';document.getElementById('summaryScore').textContent=c.pct.toFixed(1)+'%';document.getElementById('summaryGrade').textContent=gradeLabel(c.grade);document.getElementById('summaryPoints').textContent=`${c.earned.toFixed(1)} из ${c.possible.toFixed(1)} баллов`;document.getElementById('sectionScores').innerHTML=c.sec.map(s=>`<div class="qmeta"><span><b>${escapeHtml(sectionDisplayId(s.name))}</b> · ${escapeHtml(russianOnly(s.title))}</span><b>${s.p?s.pct.toFixed(1)+'%':'—'} (${s.e.toFixed(1)}/${s.p.toFixed(1)})</b></div><div class="progress"><i style="width:${s.p?s.pct:0}%"></i></div>`).join('');let bad=allQuestions().filter(q=>{let a=current.answers[q.row];return a&&a!=='Yes'&&a!=='N/A'});document.getElementById('findings').innerHTML=bad.length?'<h3>Выявленные замечания</h3>'+bad.map(q=>`<div class="finding"><b>${escapeHtml(q.id)}.</b> ${escapeHtml(q.text)}<div class="small">Ответ: ${escapeHtml(answerLabel(current.answers[q.row]))} · ${escapeHtml(current.comments[q.row]||'Комментарий не добавлен')}</div></div>`).join(''):'<p class="muted">Пока замечаний нет.</p>';scheduleSave()}
 function drawSignature(){let c=document.getElementById('signature'),ctx=c.getContext('2d'),img=current?.signature;if(!c.width){c.width=c.clientWidth*devicePixelRatio;c.height=160*devicePixelRatio}ctx.clearRect(0,0,c.width,c.height);if(img){let i=new Image();i.onload=()=>ctx.drawImage(i,0,0,c.width,c.height);i.src=img}document.getElementById('signState').textContent=img?'Подпись добавлена':'Подпись не добавлена';}
 function setupSign(){let c=document.getElementById('signature'),ctx=c.getContext('2d'),drawing=false;function pos(e){let r=c.getBoundingClientRect();return {x:(e.clientX-r.left)*c.width/r.width,y:(e.clientY-r.top)*c.height/r.height}}c.addEventListener('pointerdown',e=>{drawing=true;c.setPointerCapture(e.pointerId);let p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y)});c.addEventListener('pointermove',e=>{if(!drawing)return;let p=pos(e);ctx.lineWidth=3*devicePixelRatio;ctx.lineCap='round';ctx.strokeStyle='#151515';ctx.lineTo(p.x,p.y);ctx.stroke()});c.addEventListener('pointerup',()=>{if(!drawing)return;drawing=false;current.signature=c.toDataURL('image/png');document.getElementById('signState').textContent='Подпись добавлена';scheduleSave()});c.addEventListener('pointercancel',()=>drawing=false);document.getElementById('clearSign').onclick=()=>{ctx.clearRect(0,0,c.width,c.height);current.signature='';document.getElementById('signState').textContent='Подпись не добавлена';scheduleSave()}}
 async function updateStats(){let a=await allAudits();document.getElementById('totalAudits').textContent=a.length;document.getElementById('draftAudits').textContent=a.filter(x=>x.status!=='final').length;document.getElementById('recentList').innerHTML=a.sort((x,y)=>y.updatedAt?.localeCompare(x.updatedAt||'')||0).slice(0,5).map(x=>`<div class="history-item"><div><b>${escapeHtml(x.restaurant)}</b><div class="small">${escapeHtml(x.date)} · ${escapeHtml(x.auditor||'Без аудитора')}</div></div><button class="btn secondary" data-open="${x.id}">Открыть</button></div>`).join('')||'Пока нет сохранённых аудитов.';document.querySelectorAll('[data-open]').forEach(b=>b.onclick=async()=>openAudit(a.find(x=>x.id===b.dataset.open)))}
-async function renderHistory(){let a=await allAudits();let q=document.getElementById('historySearch').value.toLowerCase();a=a.filter(x=>(x.restaurant+' '+x.auditor+' '+x.date).toLowerCase().includes(q)).sort((x,y)=>(y.updatedAt||'').localeCompare(x.updatedAt||''));document.getElementById('historyList').innerHTML=a.map(x=>{let c=scoreFor(x);return `<div class="history-item"><div><b>${escapeHtml(x.restaurant)}</b><div class="small">${escapeHtml(x.date)} · ${escapeHtml(x.auditor||'—')} · ${x.status==='final'?'Завершён':'Черновик'}</div><span class="badge">${c.pct.toFixed(1)}% · ${c.grade}</span></div><div class="actions"><button class="btn secondary" data-hopen="${x.id}">Открыть</button><button class="btn secondary" data-dup="${x.id}">Копия</button></div></div>`}).join('')||'<p class="muted">Аудиты не найдены.</p>';document.querySelectorAll('[data-hopen]').forEach(b=>b.onclick=()=>openAudit(a.find(x=>x.id===b.dataset.hopen)));document.querySelectorAll('[data-dup]').forEach(b=>b.onclick=async()=>{let old=a.find(x=>x.id===b.dataset.dup),copy=JSON.parse(JSON.stringify(old));copy.id=newId();copy.status='draft';copy.signature='';copy.signerName='';copy.date=new Date().toISOString().slice(0,10);copy.createdAt=new Date().toISOString();await new Promise((res,rej)=>{let r=tx('readwrite').add(copy);r.onsuccess=res;r.onerror=rej});openAudit(copy)})}
+async function deleteAuditById(id){
+  const all=await allAudits();
+  const item=all.find(x=>x.id===id);
+  if(!item)return;
+  const label=`${item.restaurant||'Ресторан'} от ${item.date||'без даты'}`;
+  if(!confirm(`Удалить аудит «${label}»?\n\nВосстановить его после удаления будет нельзя. Перед удалением рекомендуется экспортировать резервную копию.`))return;
+  if(current&&current.id===id){if(typeof saveTimer!=='undefined')clearTimeout(saveTimer);current=null;}
+  await new Promise((resolve,reject)=>{const request=tx('readwrite').delete(id);request.onsuccess=()=>resolve();request.onerror=()=>reject(request.error)});
+  await updateStats();
+  await renderHistory();
+}
+async function editHistoryAuditById(id){
+  const all=await allAudits();
+  const item=all.find(x=>x.id===id);
+  if(!item)return;
+  const editable=JSON.parse(JSON.stringify(item));
+  if(editable.status==='final'){
+    if(!confirm('Этот аудит уже завершён. При редактировании он будет возвращён в черновик. После внесения изменений его нужно будет завершить повторно. Продолжить?'))return;
+    editable.status='draft';
+    delete editable.finalizedAt;
+    await new Promise((resolve,reject)=>{const request=tx('readwrite').put(editable);request.onsuccess=()=>resolve();request.onerror=()=>reject(request.error)});
+  }
+  openAudit(editable);
+  document.getElementById('auditStatus').textContent='Редактирование аудита';
+  document.getElementById('editorTitle').textContent=`Редактирование: ${editable.restaurant} • ${editable.date}`;
+}
+async function renderHistory(){
+  const all=await allAudits();
+  const search=(document.getElementById('historySearch').value||'').trim().toLowerCase();
+  const filter=document.getElementById('historyRestaurantFilter');
+  const selected=filter.value;
+  const restaurantNames=[...new Set([...defaultSettings().restaurants,...all.map(x=>x.restaurant).filter(Boolean)])].sort((a,b)=>a.localeCompare(b,'ru'));
+  filter.innerHTML='<option value="">Все рестораны</option>'+restaurantNames.map(name=>`<option value="${escapeHtml(name)}">${escapeHtml(name)}</option>`).join('');
+  filter.value=restaurantNames.includes(selected)?selected:'';
+  let list=all.filter(x=>(!filter.value||x.restaurant===filter.value)&&(`${x.restaurant||''} ${x.auditor||''} ${x.date||''} ${x.manager||''}`).toLowerCase().includes(search));
+  list.sort((x,y)=>(y.updatedAt||y.createdAt||'').localeCompare(x.updatedAt||x.createdAt||''));
+  document.getElementById('historyList').innerHTML=list.map(x=>{
+    const c=scoreFor(x);
+    const status=x.status==='final'?'Завершён':'Черновик';
+    return `<div class="history-item"><div class="history-info"><b>${escapeHtml(x.restaurant||'Без названия')}</b><div class="small">${escapeHtml(x.date||'Без даты')} · ${escapeHtml(x.auditor||'Без аудитора')} · ${status}</div><span class="badge">${c.pct.toFixed(1)}% · ${escapeHtml(gradeLabel(c.grade))}</span></div><div class="history-actions"><button class="btn secondary" data-h-edit="${escapeHtml(x.id)}">Редактировать</button><button class="btn danger" data-h-delete="${escapeHtml(x.id)}">Удалить</button><button class="btn secondary" data-dup="${escapeHtml(x.id)}">Копия</button></div></div>`;
+  }).join('')||'<p class="muted">По выбранным условиям аудиты не найдены.</p>';
+  document.querySelectorAll('[data-h-edit]').forEach(button=>button.onclick=()=>editHistoryAuditById(button.dataset.hEdit).catch(error=>alert('Не удалось открыть аудит: '+error.message)));
+  document.querySelectorAll('[data-h-delete]').forEach(button=>button.onclick=()=>deleteAuditById(button.dataset.hDelete).catch(error=>alert('Не удалось удалить аудит: '+error.message)));
+  document.querySelectorAll('[data-dup]').forEach(button=>button.onclick=async()=>{
+    const old=all.find(x=>x.id===button.dataset.dup);if(!old)return;
+    const copy=JSON.parse(JSON.stringify(old));copy.id=newId();copy.status='draft';copy.signature='';copy.signerName='';copy.date=new Date().toISOString().slice(0,10);copy.createdAt=new Date().toISOString();delete copy.finalizedAt;
+    await new Promise((resolve,reject)=>{const request=tx('readwrite').add(copy);request.onsuccess=()=>resolve();request.onerror=()=>reject(request.error)});
+    openAudit(copy);
+  });
+}
 function scoreFor(a){let save=current;current=a;let c=calc();current=save;return c}
 let lastPdfBlob=null;
 let lastPdfFile=null;
@@ -73,132 +127,225 @@ function pdfLoadImage(src){return new Promise((resolve,reject)=>{const img=new I
 
 async function renderAuditPagesToJpegs(){
   const pages=[];
-  let canvas=null,ctx=null,y=0;
-  const contentWidth=PDF_PAGE_W-PDF_MARGIN*2;
-  function startPage(){
-    canvas=document.createElement('canvas');canvas.width=PDF_PAGE_W;canvas.height=PDF_PAGE_H;
-    ctx=canvas.getContext('2d',{alpha:false});
-    if(!ctx)throw new Error('Браузер не смог создать холст для PDF.');
-    ctx.fillStyle='#ffffff';ctx.fillRect(0,0,PDF_PAGE_W,PDF_PAGE_H);
-    ctx.fillStyle='#B5121B';ctx.fillRect(PDF_MARGIN,48,9,44);
-    ctx.font='700 24px Arial, Helvetica, sans-serif';ctx.fillStyle='#171717';ctx.textBaseline='top';
-    ctx.fillText("HARDEE'S AUDIT",PDF_MARGIN+22,49);
-    ctx.font='400 17px Arial, Helvetica, sans-serif';ctx.fillStyle='#68707A';
-    ctx.fillText('Restaurant Operations · Audit report',PDF_MARGIN+22,78);
-    ctx.strokeStyle='#D9DDE2';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(PDF_MARGIN,112);ctx.lineTo(PDF_PAGE_W-PDF_MARGIN,112);ctx.stroke();
-    y=140;
+  const W=1240,H=1754,M=64;
+  const CW=W-M*2, FOOTER_Y=H-72, CONTENT_BOTTOM=H-112;
+  const COL=[82,620,264,146];
+  const C={red:'#B5121B',redDark:'#8F1018',ink:'#20252B',muted:'#66717D',line:'#D8DDE3',soft:'#F4F6F8',softer:'#FAFBFC',green:'#237A48',greenBg:'#EAF5EE',amber:'#9A6500',amberBg:'#FFF5DD',danger:'#B4232C',dangerBg:'#FDEDEE',white:'#FFFFFF',navy:'#252C35'};
+  let canvas=null,ctx=null,y=0,pageNo=0;
+  const c=calc();
+  const qs=allQuestions();
+  const total=qs.length;
+  const answered=c.done||0;
+  const unanswered=Math.max(0,total-answered);
+  const photosTotal=Object.values(current.photos||{}).reduce((n,list)=>n+(Array.isArray(list)?list.length:0),0);
+  const reportNo=(()=>{const d=String(current.date||new Date().toISOString().slice(0,10)).replace(/[^0-9]/g,'');const suffix=String(current.id||'AUDIT').replace(/[^a-z0-9]/gi,'').slice(-5).toUpperCase()||'AUDIT';return `HRD-${d}-${suffix}`})();
+  const gradeSettings=defaultSettings().grades||{A:100,B:90,C:82,F:0};
+  const violations=qs.filter(q=>{const a=current.answers?.[q.row];return !!a&&a!=='Yes'&&a!=='N/A'});
+  const criticals=violations.filter(q=>current.answers?.[q.row]==='Critical'||current.answers?.[q.row]==='Autofail'||(q.autofail&&current.answers?.[q.row]!=='Yes'&&current.answers?.[q.row]!=='N/A'));
+  const autoFails=qs.filter(q=>q.autofail&&current.answers?.[q.row]==='Autofail');
+  const money=v=>Number(v||0).toFixed(1);
+
+  function font(size=20,bold=false){ctx.font=`${bold?'700':'400'} ${size}px Arial, Helvetica, sans-serif`;}
+  function rounded(x,y0,w,h,r,fill,stroke=null,lw=1){
+    const rr=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+rr,y0);ctx.lineTo(x+w-rr,y0);ctx.quadraticCurveTo(x+w,y0,x+w,y0+rr);ctx.lineTo(x+w,y0+h-rr);ctx.quadraticCurveTo(x+w,y0+h,x+w-rr,y0+h);ctx.lineTo(x+rr,y0+h);ctx.quadraticCurveTo(x,y0+h,x,y0+h-rr);ctx.lineTo(x,y0+rr);ctx.quadraticCurveTo(x,y0,x+rr,y0);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke()}
   }
+  function wrapText(value,maxWidth,size=20,bold=false){
+    font(size,bold);const out=[];const raw=String(value??'').replace(/\r/g,'').split('\n');
+    for(const part of raw){
+      if(!part.trim()){out.push('');continue;}
+      const words=part.split(/\s+/);let line='';
+      for(let word of words){
+        if(ctx.measureText(word).width>maxWidth){
+          if(line){out.push(line);line='';}
+          let chunk='';for(const ch of word){const test=chunk+ch;if(chunk&&ctx.measureText(test).width>maxWidth){out.push(chunk);chunk=ch;}else chunk=test;}line=chunk;continue;
+        }
+        const test=line?line+' '+word:word;
+        if(line&&ctx.measureText(test).width>maxWidth){out.push(line);line=word;}else line=test;
+      }
+      if(line)out.push(line);
+    }
+    return out.length?out:[''];
+  }
+  function drawBlock(value,x,y0,w,size=20,opts={}){
+    const bold=!!opts.bold,lh=opts.lineHeight||Math.round(size*1.32),color=opts.color||C.ink;
+    const lines=wrapText(value,w,size,bold);ctx.fillStyle=color;ctx.textBaseline='top';font(size,bold);
+    lines.forEach((line,i)=>{if(line)ctx.fillText(line,x,y0+i*lh,w);});
+    return lines.length*lh;
+  }
+  function drawRight(value,x,y0,w,size=18,opts={}){font(size,!!opts.bold);ctx.fillStyle=opts.color||C.ink;ctx.textBaseline='top';ctx.textAlign='right';ctx.fillText(String(value??''),x+w,y0,w);ctx.textAlign='left';}
+  function line(x1,y1,x2,y2,color=C.line,lw=1){ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();}
+  function sectionTitle(title,eyebrow=''){const y0=y;ctx.fillStyle=C.red;ctx.fillRect(M,y0,7,34);if(eyebrow){font(13,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText(eyebrow.toUpperCase(),M+20,y0+1);}const n=wrapText(title,CW-20,24,true).length;drawBlock(title,M+20,y0+18,CW-20,24,{bold:true,lineHeight:31});y=y0+18+n*31+8;}
+  function drawHeader(){
+    ctx.fillStyle=C.white;ctx.fillRect(0,0,W,H);
+    ctx.fillStyle=C.red;ctx.fillRect(M,42,8,50);
+    font(31,true);ctx.fillStyle=C.ink;ctx.textBaseline='top';ctx.fillText("HARDEE'S",M+22,42);
+    const brandWidth=ctx.measureText("HARDEE'S").width; font(16,true);ctx.fillStyle=C.red;ctx.fillText('ОПЕРАЦИОННЫЙ КОНТРОЛЬ',M+28+brandWidth,51);
+    font(15,false);ctx.fillStyle=C.muted;ctx.fillText('ОТЧЁТ ПО КАЧЕСТВУ И ОПЕРАЦИОННОМУ АУДИТУ',M+22,80);
+    font(14,true);ctx.fillStyle=C.muted;ctx.textAlign='right';ctx.fillText(reportNo,W-M,48);ctx.textAlign='left';
+    font(12,false);ctx.fillStyle=C.muted;ctx.textAlign='right';ctx.fillText(current.status==='final'?'ЗАВЕРШЁННЫЙ ОТЧЁТ':'ЧЕРНОВИК ОТЧЁТА',W-M,72);ctx.textAlign='left';
+    line(M,112,W-M,112,C.line,2);y=136;
+  }
+  function startPage(){canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;ctx=canvas.getContext('2d',{alpha:false});if(!ctx)throw new Error('Браузер не смог создать холст страницы PDF.');pageNo++;drawHeader();}
   function finishPage(){
     if(!canvas)return;
-    ctx.strokeStyle='#D9DDE2';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(PDF_MARGIN,PDF_PAGE_H-62);ctx.lineTo(PDF_PAGE_W-PDF_MARGIN,PDF_PAGE_H-62);ctx.stroke();
-    ctx.font='400 16px Arial, Helvetica, sans-serif';ctx.fillStyle='#777777';ctx.textBaseline='top';
-    ctx.fillText(`${pdfText(current.restaurant)} · ${pdfText(current.date)}`,PDF_MARGIN,PDF_PAGE_H-48);
-    pages.push(pdfDataUrlBytes(canvas.toDataURL('image/jpeg',0.88)));
-    canvas.width=1;canvas.height=1;canvas=null;ctx=null;
+    line(M,FOOTER_Y,W-M,FOOTER_Y,C.line,1);
+    font(13,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText("HARDEE'S  •  ВНУТРЕННИЙ АУДИТ",M,FOOTER_Y+17);
+    font(13,false);ctx.textAlign='center';ctx.fillText(`${pdfText(current.restaurant)}  |  ${pdfText(current.date)}`,W/2,FOOTER_Y+17);ctx.textAlign='right';ctx.fillText(`СТРАНИЦА ${String(pageNo).padStart(2,'0')}  •  ${reportNo}`,W-M,FOOTER_Y+17);ctx.textAlign='left';
+    pages.push(pdfDataUrlBytes(canvas.toDataURL('image/jpeg',0.9)));canvas.width=1;canvas.height=1;canvas=null;ctx=null;
   }
   function nextPage(){finishPage();startPage();}
-  function ensureRoom(height){if(y+height>PDF_PAGE_H-PDF_MARGIN-78)nextPage();}
-  function paragraph(text,opts={}){
-    const size=opts.size||24,lh=opts.lineHeight||Math.round(size*1.38);
-    const styleFont=`${opts.bold?'700':'400'} ${size}px Arial, Helvetica, sans-serif`;
-    const styleColor=opts.color||'#202124';
-    const lines=String(text??'').replace(/\r/g,'').split('\n');
-    for(const line of lines){
-      const words=line.split(/\s+/).filter(Boolean);
-      if(!words.length){ensureRoom(lh);y+=lh;continue;}
-      let item='';
-      ctx.font=styleFont;
-      ctx.fillStyle=styleColor;ctx.textBaseline='top';
-      for(const word of words){
-        const test=item?item+' '+word:word;
-        if(item&&ctx.measureText(test).width>contentWidth){
-          ensureRoom(lh);ctx.font=styleFont;ctx.fillStyle=styleColor;ctx.textBaseline='top';ctx.fillText(item,PDF_MARGIN,y,contentWidth);y+=lh;item=word;
-        }else item=test;
-      }
-      if(item){ensureRoom(lh);ctx.font=styleFont;ctx.fillStyle=styleColor;ctx.textBaseline='top';ctx.fillText(item,PDF_MARGIN,y,contentWidth);y+=lh;}
+  function canFit(h){return y+h<=CONTENT_BOTTOM;}
+  function ensureRoom(h,onNewPage){if(!canFit(h)){nextPage();if(onNewPage)onNewPage();}}
+  function drawPill(text,x,y0,fill,color,w=150){rounded(x,y0,w,30,15,fill);font(13,true);ctx.fillStyle=color;ctx.textBaseline='middle';ctx.textAlign='center';ctx.fillText(text,x+w/2,y0+15,w-10);ctx.textAlign='left';}
+  function drawInfoCard(x,y0,w,title,rows){
+    const labelW=145, valueW=w-labelW-36;
+    const computed=rows.map(r=>({r,labelLines:wrapText(r[0],labelW-18,12,true).length,valueLines:wrapText(r[1]||'—',valueW,16,false).length}));
+    const h=44+computed.reduce((n,o)=>n+Math.max(29,o.labelLines*16,o.valueLines*21)+7,0)+5;
+    rounded(x,y0,w,h,12,C.white,C.line,1.5);ctx.fillStyle=C.navy;ctx.fillRect(x,y0,w,40);font(15,true);ctx.fillStyle=C.white;ctx.textBaseline='middle';ctx.fillText(title.toUpperCase(),x+16,y0+20);
+    let yy=y0+52;for(const item of computed){const rh=Math.max(29,item.labelLines*16,item.valueLines*21);drawBlock(item.r[0].toUpperCase(),x+16,yy+2,labelW-18,12,{bold:true,lineHeight:16,color:C.muted});drawBlock(item.r[1]||'—',x+labelW,yy,valueW,16,{bold:true,lineHeight:21,color:C.ink});yy+=rh+7;}
+    return h;
+  }
+  function gradeRanges(){
+    const a=Number(gradeSettings.A??100),b=Number(gradeSettings.B??90),cc=Number(gradeSettings.C??82),f=Number(gradeSettings.F??0);
+    return [{g:'A',range:a>=100?'100%':`${a.toFixed(0)}–100%`,fill:C.greenBg,color:C.green},{g:'B',range:`${b.toFixed(0)}–${Math.max(b,a-.1).toFixed(1)}%`,fill:'#EAF0FA',color:'#365C91'},{g:'C',range:`${cc.toFixed(0)}–${Math.max(cc,b-.1).toFixed(1)}%`,fill:C.amberBg,color:C.amber},{g:'F',range:`${f.toFixed(0)}–${Math.max(f,cc-.1).toFixed(1)}%`,fill:C.dangerBg,color:C.danger}];
+  }
+  function drawTableHeader(x,y0,widths,labels,height=42){
+    let xx=x;ctx.fillStyle=C.navy;ctx.fillRect(x,y0,widths.reduce((a,b)=>a+b,0),height);
+    labels.forEach((lab,i)=>{font(14,true);ctx.fillStyle=C.white;ctx.textBaseline='middle';const align=(i===0||i===2||i===3)?'center':'left';if(align==='center'){ctx.textAlign='center';ctx.fillText(lab,xx+widths[i]/2,y0+height/2,widths[i]-10);ctx.textAlign='left';}else ctx.fillText(lab,xx+12,y0+height/2,widths[i]-22);xx+=widths[i];});
+    let bx=x;for(let i=0;i<widths.length-1;i++){bx+=widths[i];line(bx,y0,bx,y0+height,'#59616B',1);}
+  }
+  function sectionStats(section){
+    const s=c.sec.find(z=>String(z.name)===String(section.id));
+    const qs2=section.questions;const done=qs2.filter(q=>!!current.answers?.[q.row]).length;
+    const bad=qs2.filter(q=>{const a=current.answers?.[q.row];return !!a&&a!=='Yes'&&a!=='N/A'}).length;
+    const critical=qs2.filter(q=>{const a=current.answers?.[q.row];return a==='Critical'||a==='Autofail'||(q.autofail&&a&&a!=='Yes'&&a!=='N/A')}).length;
+    return {s,done,bad,critical,total:qs2.length,deduct:s?Math.max(0,s.p-s.e):0};
+  }
+  function drawCover(){
+    sectionTitle('ОТЧЁТ ОБ АУДИТЕ РЕСТОРАНА','');
+    const gap=16,cardW=(CW-gap)/2;
+    const leftRows=[['РЕСТОРАН',pdfText(current.restaurant)||'—'],['ДЕЖУРНЫЙ МЕНЕДЖЕР',pdfText(current.manager)||'—'],['АУДИТОР',pdfText(current.auditor)||'—']];
+    const opened=current.createdAt?localDateTime(current.createdAt):'—';
+    const closed=current.finalizedAt?localDateTime(current.finalizedAt):(current.updatedAt?localDateTime(current.updatedAt):'—');
+    const rightRows=[['НОМЕР ОТЧЁТА',reportNo],['ДАТА АУДИТА',pdfText(current.date)||'—'],['НАЧАЛО АУДИТА',opened],['ЗАВЕРШЕНИЕ АУДИТА',current.finalizedAt?localDateTime(current.finalizedAt):'—'],['СТАТУС',current.status==='final'?'ЗАВЕРШЁН':'ЧЕРНОВИК']];
+    const h1=drawInfoCard(M,y,cardW,'ИНФОРМАЦИЯ О РЕСТОРАНЕ',leftRows),h2=drawInfoCard(M+cardW+gap,y,cardW,'ИНФОРМАЦИЯ ОБ АУДИТЕ',rightRows);y+=Math.max(h1,h2)+18;
+
+    const kpiGap=10,kpiW=(CW-kpiGap*5)/6,kpiH=120;
+    const kpis=[
+      {label:'ОБЩАЯ ОЦЕНКА',value:`${c.pct.toFixed(1)}%`,sub:'Итоговый результат',fill:'#F3F5F7',color:C.ink},
+      {label:'ОЦЕНКА',value:gradeLabel(c.grade),sub:c.autofail?'АВТОМАТИЧЕСКИЙ ПРОВАЛ':'Итоговая оценка',fill:c.grade==='A'||c.grade==='B'?C.greenBg:(c.grade==='RED'||c.grade==='F'?C.dangerBg:C.amberBg),color:c.grade==='A'||c.grade==='B'?C.green:(c.grade==='RED'||c.grade==='F'?C.danger:C.amber)},
+      {label:'НАРУШЕНИЯ',value:String(violations.length),sub:'Выявлено замечаний',fill:violations.length?C.dangerBg:C.greenBg,color:violations.length?C.danger:C.green},
+      {label:'КРИТИЧЕСКИЕ',value:String(criticals.length),sub:'Критические нарушения',fill:criticals.length?C.dangerBg:C.greenBg,color:criticals.length?C.danger:C.green},
+      {label:'СНЯТО БАЛЛОВ',value:money(Math.max(0,c.possible-c.earned)),sub:'Сумма штрафных баллов',fill:(c.possible-c.earned)>0?C.amberBg:C.greenBg,color:(c.possible-c.earned)>0?C.amber:C.green},
+      {label:'ЗАПОЛНЕНО',value:`${total?Math.round(answered/total*100):0}%`,sub:`${answered} из ${total} вопросов`,fill:C.soft,color:C.ink}
+    ];
+    kpis.forEach((k,i)=>{const x=M+i*(kpiW+kpiGap);rounded(x,y,kpiW,kpiH,10,k.fill,C.line);font(12,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText(k.label,x+12,y+13,kpiW-24);font(34,true);ctx.fillStyle=k.color;ctx.fillText(k.value,x+12,y+38,kpiW-24);font(13,false);ctx.fillStyle=C.muted;ctx.fillText(k.sub,x+12,y+88,kpiW-24);});
+    y+=kpiH+22;
+
+    sectionTitle('РЕЗУЛЬТАТЫ ПО РАЗДЕЛАМ','СВОДКА ДЛЯ РУКОВОДСТВА');
+    const widths=[74,600,150,145,143];drawTableHeader(M,y,widths,['№','РАЗДЕЛ','СНЯТО БАЛЛОВ','ОЦЕНКА','СТАТУС']);y+=42;
+    for(let i=0;i<questionsData.sections.length;i++){
+      const sec=questionsData.sections[i],st=sectionStats(sec);const titleLines=wrapText(russianOnly(sec.title),widths[1]-22,15,true);const rowH=Math.max(44,Math.min(61,titleLines.length*18+15));
+      const fill=i%2?C.softer:C.white;ctx.fillStyle=fill;ctx.fillRect(M,y,CW,rowH);ctx.strokeStyle=C.line;ctx.lineWidth=1;ctx.strokeRect(M,y,CW,rowH);
+      let xx=M;for(let j=0;j<widths.length-1;j++){xx+=widths[j];line(xx,y,xx,y+rowH,C.line,1);}
+      font(15,true);ctx.fillStyle=C.muted;ctx.textBaseline='middle';ctx.textAlign='center';ctx.fillText(String(i+1).padStart(2,'0'),M+widths[0]/2,y+rowH/2);ctx.textAlign='left';
+      drawBlock(russianOnly(sec.title),M+widths[0]+11,y+(rowH-titleLines.length*18)/2,widths[1]-22,15,{bold:true,lineHeight:18,color:C.ink});
+      const deducted=st.deduct;const score=st.s?.pct??0;
+      font(16,true);ctx.fillStyle=deducted>0?C.danger:C.ink;ctx.textAlign='center';ctx.fillText(money(deducted),M+widths[0]+widths[1]+widths[2]/2,y+rowH/2);
+      ctx.fillStyle=C.ink;ctx.fillText(st.s&&st.s.p>0?`${score.toFixed(1)}%`:'—',M+widths[0]+widths[1]+widths[2]+widths[3]/2,y+rowH/2);
+      const status=st.done<st.total?'НЕ ЗАПОЛНЕН':st.critical?'КРИТИЧЕСКОЕ':st.bad?'ПРОВЕРИТЬ':'СООТВЕТСТВУЕТ';
+      const sc=status==='СООТВЕТСТВУЕТ'?C.green:(status==='НЕ ЗАПОЛНЕН'?C.amber:C.danger);font(12,true);ctx.fillStyle=sc;ctx.fillText(status,M+CW-widths[4]/2,y+rowH/2);ctx.textAlign='left';
+      y+=rowH;
     }
-    if(opts.after)y+=opts.after;
+    const totalH=43;ctx.fillStyle='#EEF1F4';ctx.fillRect(M,y,CW,totalH);ctx.strokeStyle=C.line;ctx.strokeRect(M,y,CW,totalH);
+    let txx=M;for(let j=0;j<widths.length-1;j++){txx+=widths[j];line(txx,y,txx,y+totalH,C.line,1);}
+    font(15,true);ctx.fillStyle=C.ink;ctx.textBaseline='middle';ctx.fillText('ИТОГО',M+widths[0]+12,y+totalH/2,widths[1]-20);
+    ctx.textAlign='center';ctx.fillStyle=C.danger;ctx.fillText(money(Math.max(0,c.possible-c.earned)),M+widths[0]+widths[1]+widths[2]/2,y+totalH/2);ctx.fillStyle=C.ink;ctx.fillText(`${c.pct.toFixed(1)}%`,M+widths[0]+widths[1]+widths[2]+widths[3]/2,y+totalH/2);ctx.fillStyle=c.autofail?C.danger:(c.failed?C.amber:C.green);ctx.font='700 12px Arial, Helvetica, sans-serif';ctx.fillText(c.autofail?'АВТОМАТИЧЕСКИЙ ПРОВАЛ':(unanswered?'НЕ ЗАПОЛНЕНО':(c.failed?'ПРОВЕРИТЬ':'СООТВЕТСТВУЕТ')),M+CW-widths[4]/2,y+totalH/2);ctx.textAlign='left';y+=totalH+17;
+    font(14,true);ctx.fillStyle=C.ink;ctx.textBaseline='top';ctx.fillText('ШКАЛА ОЦЕНОК',M,y);y+=26;
+    const bands=gradeRanges(),bw=(CW-24*3)/4;
+    bands.forEach((b,i)=>{const x=M+i*(bw+24);rounded(x,y,bw,51,8,b.fill);font(17,true);ctx.fillStyle=b.color;ctx.textBaseline='middle';ctx.fillText(b.g,x+12,y+17);font(13,true);ctx.textAlign='right';ctx.fillText(b.range,x+bw-12,y+17);ctx.textAlign='left';font(11,false);ctx.fillStyle=C.muted;ctx.fillText('ДИАПАЗОН БАЛЛОВ',x+12,y+34);});
+    y+=67;
+    const noteText=current.note||'Дополнительная информация аудитора не указана.';
+    const noteLines=wrapText(noteText,CW-34,16,false),noteH=Math.max(74,noteLines.length*22+54);
+    rounded(M,y,CW,noteH,8,C.softer,C.line);ctx.fillStyle=C.red;ctx.fillRect(M,y,5,noteH);font(14,true);ctx.fillStyle=C.red;ctx.textBaseline='top';ctx.fillText('ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ',M+17,y+14);drawBlock(noteText,M+17,y+42,CW-34,16,{lineHeight:22,color:C.ink});y+=noteH+14;
+    font(13,false);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText(`Фотографий: ${photosTotal}  •  Не заполнено пунктов: ${unanswered}  •  Критических нарушений: ${criticals.length}`,M,y+2);y+=26;
   }
-  function separator(){ensureRoom(18);ctx.strokeStyle='#E1E4E8';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(PDF_MARGIN,y+7);ctx.lineTo(PDF_PAGE_W-PDF_MARGIN,y+7);ctx.stroke();y+=19;}
-
-  startPage();
-  paragraph('ОТЧЁТ АУДИТА РЕСТОРАНА',{size:34,lineHeight:44,bold:true,color:'#B5121B',after:8});
-  paragraph(`Ресторан: ${pdfText(current.restaurant)||'—'}`,{size:24,lineHeight:33,bold:true});
-  paragraph(`Дата аудита: ${pdfText(current.date)||'—'}`,{size:22,lineHeight:30});
-  paragraph(`Аудитор: ${pdfText(current.auditor)||'—'}`,{size:22,lineHeight:30});
-  paragraph(`Дежурный менеджер: ${pdfText(current.manager)||'—'}`,{size:22,lineHeight:30});
-  if(current.note)paragraph(`Дополнительная информация / Cost center: ${pdfText(current.note)}`,{size:21,lineHeight:29});
-  y+=12;separator();
-
-  const c=calc();
-  paragraph('ИТОГОВАЯ ОЦЕНКА',{size:27,lineHeight:37,bold:true,color:'#B5121B'});
-  paragraph(`${c.pct.toFixed(1)}%  ·  Grade: ${c.grade}${c.autofail?'  ·  AUTOfail':''}`,{size:31,lineHeight:42,bold:true});
-  paragraph(`Баллы: ${c.earned.toFixed(1)} из ${c.possible.toFixed(1)}  ·  Заполнено: ${c.done} из ${allQuestions().length}  ·  Замечаний: ${c.failed}`,{size:21,lineHeight:29});
-  const totalPhotos=Object.values(current.photos||{}).reduce((n,list)=>n+(Array.isArray(list)?list.length:0),0);
-  paragraph(`Фотографий: ${totalPhotos}`,{size:21,lineHeight:29});
-  y+=10;separator();
-
-  paragraph('РЕЗУЛЬТАТЫ ПО РАЗДЕЛАМ',{size:27,lineHeight:36,bold:true,color:'#B5121B'});
-  for(const sec of c.sec){
-    paragraph(`${pdfText(sec.name)} — ${pdfText(sec.title)}`,{size:21,lineHeight:29,bold:true});
-    paragraph(`Результат: ${sec.e.toFixed(1)} / ${sec.p.toFixed(1)} баллов${sec.p?` (${sec.pct.toFixed(1)}%)`:''}`,{size:20,lineHeight:27,color:'#4B5563'});
+  function answerDisplay(a){if(!a)return {text:'Не заполнено',color:C.amber,fill:C.amberBg};if(a==='Yes')return{text:'Соответствует стандарту',color:C.green,fill:C.greenBg};if(a==='No')return{text:'Не соответствует стандарту',color:C.danger,fill:C.dangerBg};if(a==='Critical')return{text:'Критическое нарушение',color:C.danger,fill:C.dangerBg};if(a==='Autofail')return{text:'АВТОМАТИЧЕСКИЙ ПРОВАЛ',color:C.white,fill:C.red};if(a==='N/A')return{text:'Не применимо',color:C.muted,fill:C.soft};return{text:answerLabel(a),color:C.ink,fill:C.soft};}
+  function detailHeader(section,index,continued=false){
+    sectionTitle(`${russianOnly(section.title)}${continued?' — ПРОДОЛЖЕНИЕ':''}`,`РАЗДЕЛ ${String(index+1).padStart(2,'0')}`);
+    const st=sectionStats(section);const statsText=`Заполнено: ${st.done} из ${st.total}  •  Нарушений: ${st.bad}  •  Снято баллов: ${money(st.deduct)}`;
+    font(14,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText(statsText,M,y-6,CW);
+    y+=22;drawTableHeader(M,y,COL,['№','ВОПРОС','ОТВЕТ','СНЯТО БАЛЛОВ'],44);y+=44;
   }
-  y+=8;separator();
-
-  for(const section of questionsData.sections){
-    paragraph(`${pdfText(section.id)} — ${pdfText(section.title)}`,{size:28,lineHeight:38,bold:true,color:'#B5121B',after:5});
-    for(const q of section.questions){
-      ensureRoom(80);
-      paragraph(`${pdfText(q.id)}  ·  Вес: ${Number(q.points||0).toFixed(1)} балл.`,{size:19,lineHeight:26,bold:true,color:'#B5121B'});
-      paragraph(pdfText(q.text),{size:23,lineHeight:31,bold:true});
-      const answer=current.answers&&current.answers[q.row]?current.answers[q.row]:'Не заполнено';
-      paragraph(`Ответ: ${pdfText(answer)}`,{size:21,lineHeight:29,bold:true,color:'#252A30'});
-      if(q.autofail)paragraph('Пункт с признаком Autofail',{size:20,lineHeight:28,bold:true,color:'#B5121B'});
-      const comment=current.comments&&current.comments[q.row]?current.comments[q.row]:'';
-      if(comment)paragraph(`Комментарий: ${comment}`,{size:20,lineHeight:28,color:'#424A53'});
-      const photos=Array.isArray(current.photos&&current.photos[q.row])?current.photos[q.row]:[];
-      for(let i=0;i<photos.length;i++){
-        const photo=photos[i],data=photoData(photo),when=localDateTime(photoTime(photo));
-        try{
-          if(data&&/^data:image\//i.test(data)){
-            const img=await pdfLoadImage(data);
-            const maxW=Math.min(contentWidth,820),maxH=420;
-            const scale=Math.min(maxW/img.width,maxH/img.height,1);
-            const dw=Math.max(1,Math.round(img.width*scale)),dh=Math.max(1,Math.round(img.height*scale));
-            ensureRoom(dh+72);
-            ctx.fillStyle='#F4F5F7';ctx.fillRect(PDF_MARGIN,y,contentWidth,dh+64);
-            ctx.drawImage(img,PDF_MARGIN+8,y+8,dw,dh);
-            ctx.font='700 19px Arial, Helvetica, sans-serif';ctx.fillStyle='#252A30';ctx.textBaseline='top';
-            ctx.fillText(`Фото ${i+1}`,PDF_MARGIN+12,y+dh+16);
-            ctx.font='400 18px Arial, Helvetica, sans-serif';ctx.fillStyle='#555D66';
-            ctx.fillText(`Дата и время: ${when}`,PDF_MARGIN+112,y+dh+17,contentWidth-124);
-            y+=dh+78;
-          }else{
-            paragraph(`Фото ${i+1}: файл фотографии недоступен. Время: ${when}`,{size:19,lineHeight:26,color:'#A15C00'});
-          }
-        }catch(photoErr){
-          paragraph(`Фото ${i+1}: не удалось вставить изображение (${photoErr.message||'ошибка'}). Время: ${when}`,{size:18,lineHeight:25,color:'#A15C00'});
-        }
+  function questionRowBase(section,index,q){
+    const a=current.answers?.[q.row]||'';const answer=answerDisplay(a);const comment=current.comments?.[q.row]||'';
+    const bad=!!a&&a!=='Yes'&&a!=='N/A';const qLines=wrapText(q.text,COL[1]-24,18,true);const commentLines=comment?wrapText(comment,COL[1]-24,15,false):[];
+    const weightLine=q.points>0?1:0;const textH=qLines.length*24+weightLine*18+(comment?18:0)+commentLines.length*20;
+    const answerLines=wrapText(answer.text,COL[2]-28,15,true);
+    const rowH=Math.max(76,textH+26,answerLines.length*19+30);
+    return {a,answer,comment,bad,qLines,commentLines,rowH,weight:q.points||0};
+  }
+  function drawQuestionRow(section,index,q){
+    let d=questionRowBase(section,index,q);ensureRoom(d.rowH,()=>detailHeader(section,index,true));
+    const x=M,yy=y,h=d.rowH;const bg=d.bad?C.dangerBg:(d.a?C.white:C.amberBg);ctx.fillStyle=bg;ctx.fillRect(x,yy,CW,h);ctx.strokeStyle=C.line;ctx.lineWidth=1;ctx.strokeRect(x,yy,CW,h);
+    let xx=x;for(let i=0;i<COL.length-1;i++){xx+=COL[i];line(xx,yy,xx,yy+h,C.line,1);}
+    font(17,true);ctx.fillStyle=C.ink;ctx.textBaseline='middle';ctx.textAlign='center';ctx.fillText(String(q.id||''),x+COL[0]/2,yy+h/2,COL[0]-8);ctx.textAlign='left';
+    let ty=yy+12;drawBlock(q.text,x+COL[0]+12,ty,COL[1]-24,18,{bold:true,lineHeight:24,color:C.ink});ty+=d.qLines.length*24;
+    if(q.points>0){font(13,false);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText(`Максимальный вес: ${money(q.points)} балл.`,x+COL[0]+12,ty+2);ty+=18;}
+    if(d.comment){font(13,true);ctx.fillStyle=C.red;ctx.textBaseline='top';ctx.fillText('КОММЕНТАРИЙ:',x+COL[0]+12,ty+2);ty+=18;drawBlock(d.comment,x+COL[0]+12,ty,COL[1]-24,15,{lineHeight:20,color:C.ink});}
+    const ax=x+COL[0]+COL[1]+14, answerY=yy+Math.max(9,(h-58)/2);const answerLines=wrapText(d.answer.text,COL[2]-28,15,true);const badgeH=Math.max(34,answerLines.length*19+12);rounded(ax,answerY,COL[2]-28,badgeH,7,d.answer.fill);drawBlock(d.answer.text,ax+10,answerY+(badgeH-answerLines.length*19)/2,COL[2]-48,15,{bold:true,lineHeight:19,color:d.answer.color});
+    const deduction=(d.a&&d.a!=='Yes'&&d.a!=='N/A'&&q.points>0)?q.points:0;const auto=(q.autofail&&d.a==='Autofail');font(18,true);ctx.fillStyle=auto?C.danger:(deduction>0?C.danger:C.ink);ctx.textBaseline='middle';ctx.textAlign='center';ctx.fillText(auto?'АВТОПРОВАЛ':money(deduction),x+COL[0]+COL[1]+COL[2]+COL[3]/2,yy+h/2,COL[3]-10);ctx.textAlign='left';
+    y+=h;
+  }
+  async function drawPhotoRows(section,index,q){
+    const arr=Array.isArray(current.photos?.[q.row])?current.photos[q.row]:[];if(!arr.length)return;
+    for(let i=0;i<arr.length;i+=2){
+      const group=arr.slice(i,i+2);const rowH=176;ensureRoom(rowH,()=>detailHeader(section,index,true));
+      const x=M,yy=y;ctx.fillStyle=C.softer;ctx.fillRect(x,yy,CW,rowH);ctx.strokeStyle=C.line;ctx.strokeRect(x,yy,CW,rowH);line(x+COL[0],yy,x+COL[0],yy+rowH,C.line,1);
+      font(12,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.textAlign='center';ctx.fillText(i===0?'ФОТО':'ПРОДОЛЖЕНИЕ',x+COL[0]/2,yy+15,COL[0]-8);ctx.textAlign='left';
+      const cellX=x+COL[0]+12,cellW=(CW-COL[0]-36)/2,top=yy+10;
+      for(let k=0;k<group.length;k++){
+        const p=group[k],raw=photoData(p),time=photoTime(p),cx=cellX+k*(cellW+12),imgY=top+17,imgW=cellW-10,imgH=125;
+        rounded(cx,top,cellW,rowH-20,6,C.white,C.line);
+        font(12,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText(`ФОТО №${String(i+k+1).padStart(2,'0')}`,cx+9,top+7);
+        if(raw&&/^data:image\//i.test(raw)){
+          try{const img=await pdfLoadImage(raw);const scale=Math.min(imgW/img.width,imgH/img.height);const dw=img.width*scale,dh=img.height*scale;ctx.fillStyle='#E7EAEE';ctx.fillRect(cx+8,imgY,imgW,imgH);ctx.drawImage(img,cx+8+(imgW-dw)/2,imgY+(imgH-dh)/2,dw,dh);}
+          catch(e){font(12,false);ctx.fillStyle=C.danger;ctx.fillText('Не удалось загрузить фотографию',cx+15,imgY+45,cellW-30);}
+        } else {font(12,false);ctx.fillStyle=C.amber;ctx.fillText('Фотография недоступна',cx+15,imgY+45,cellW-30);}
+        const stamp=time?localDateTime(time):'Время съёмки не записано';ctx.fillStyle='rgba(20,24,29,0.88)';ctx.fillRect(cx+8,imgY+imgH-27,imgW,27);font(12,true);ctx.fillStyle=C.white;ctx.textBaseline='middle';ctx.fillText(stamp,cx+16,imgY+imgH-13,imgW-16);
       }
-      y+=8;separator();
+      y+=rowH;
     }
   }
+  async function drawSignoff(){
+    sectionTitle('ПОДТВЕРЖДЕНИЕ РЕЗУЛЬТАТОВ АУДИТА','ИТОГОВОЕ ПОДТВЕРЖДЕНИЕ');
+    const c2=calc();const statusText=current.status==='final'?'ЗАВЕРШЁН':'ЧЕРНОВИК';
+    rounded(M,y,CW,92,10,C.soft,C.line);font(14,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText('ИТОГОВЫЙ РЕЗУЛЬТАТ',M+18,y+15);font(31,true);ctx.fillStyle=c2.autofail?C.danger:(c2.pct>=90?C.green:C.ink);ctx.fillText(`${c2.pct.toFixed(1)}%  ·  ${c2.grade}`,M+18,y+38);font(14,true);ctx.textAlign='right';ctx.fillStyle=C.muted;ctx.fillText(statusText,M+CW-18,y+20);ctx.textAlign='left';y+=115;
+    const boxH=255;rounded(M,y,CW,boxH,10,C.white,C.line,1.5);ctx.fillStyle=C.navy;ctx.fillRect(M,y,CW,42);font(15,true);ctx.fillStyle=C.white;ctx.textBaseline='middle';ctx.fillText('ПОДТВЕРЖДЕНИЕ ДЕЖУРНОГО МЕНЕДЖЕРА',M+16,y+21);
+    font(15,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText('ФИО МЕНЕДЖЕРА',M+18,y+60);drawBlock(current.signerName||current.manager||'Не указано',M+18,y+84,CW-36,20,{bold:true,lineHeight:26,color:C.ink});
+    const sign=safePdfImage(current.signature);const sigY=y+128;rounded(M+18,sigY,CW-36,98,6,C.softer,C.line);
+    if(sign){try{const img=await pdfLoadImage(sign);const scale=Math.min((CW-70)/img.width,80/img.height,1);ctx.drawImage(img,M+30,sigY+8,img.width*scale,img.height*scale);}catch(e){font(14,false);ctx.fillStyle=C.danger;ctx.fillText('Не удалось загрузить подпись',M+34,sigY+42);}}
+    else {font(14,false);ctx.fillStyle=C.muted;ctx.fillText('Подпись не добавлена',M+34,sigY+42);}
+    y+=boxH+22;
+    const audH=112;rounded(M,y,CW,audH,10,C.softer,C.line);font(14,true);ctx.fillStyle=C.muted;ctx.textBaseline='top';ctx.fillText('АУДИТОР',M+18,y+17);drawBlock(current.auditor||'—',M+18,y+43,360,18,{bold:true,lineHeight:24});font(14,true);ctx.fillStyle=C.muted;ctx.fillText('ОТЧЁТ СФОРМИРОВАН',M+420,y+17);drawBlock(localDateTime(new Date().toISOString()),M+420,y+43,CW-440,16,{bold:true,lineHeight:22});y+=audH+18;
+    font(12,false);ctx.fillStyle=C.muted;drawBlock('Подпись менеджера является внутренним подтверждением в приложении, а не сертифицированной электронной подписью.',M,y,CW,12,{lineHeight:17,color:C.muted});
+  }
 
-  paragraph('ПОДТВЕРЖДЕНИЕ ДЕЖУРНОГО МЕНЕДЖЕРА',{size:27,lineHeight:37,bold:true,color:'#B5121B'});
-  paragraph(`ФИО менеджера: ${pdfText(current.signerName||current.manager)||'Не указано'}`,{size:22,lineHeight:30,bold:true});
-  paragraph(`Дата формирования отчёта: ${new Date().toLocaleString('ru-RU')}`,{size:19,lineHeight:26,color:'#555D66'});
-  const sign=safePdfImage(current.signature);
-  if(sign){
-    try{
-      const img=await pdfLoadImage(sign);const maxW=520,maxH=180,scale=Math.min(maxW/img.width,maxH/img.height,1),dw=img.width*scale,dh=img.height*scale;
-      ensureRoom(dh+30);ctx.fillStyle='#F5F6F8';ctx.fillRect(PDF_MARGIN,y,contentWidth,dh+22);ctx.drawImage(img,PDF_MARGIN+10,y+8,dw,dh);y+=dh+34;
-    }catch(e){paragraph('Подпись сохранена, но изображение подписи не удалось прочитать.',{size:19,lineHeight:26,color:'#A15C00'});}
-  }else paragraph('Подпись в аудите не добавлена.',{size:20,lineHeight:28,color:'#A15C00'});
-  finishPage();
+  startPage();drawCover();finishPage();startPage();
+  for(let si=0;si<questionsData.sections.length;si++){
+    const section=questionsData.sections[si];
+    const headingLines=wrapText(section.title,CW-20,24,true).length;
+    const required=18+headingLines*31+8+22+44+78;
+    if(!canFit(required))nextPage();
+    detailHeader(section,si,false);
+    for(const q of section.questions){drawQuestionRow(section,si,q);await drawPhotoRows(section,si,q);}
+  }
+  // Keep the acknowledgement on the last detail page when sufficient space remains.
+  if(!canFit(620))nextPage();
+  await drawSignoff();finishPage();
   if(!pages.length)throw new Error('Не удалось создать страницы отчёта.');
   return pages;
 }
-
 function assembleImagePdf(jpegPages){
   if(!Array.isArray(jpegPages)||!jpegPages.length)throw new Error('В PDF нет страниц.');
   const chunks=[];let total=0;const offsets=[];
@@ -248,14 +395,14 @@ async function printReport(){
     if(!blob||blob.size<3000)throw new Error(`PDF получился слишком маленьким (${blob?blob.size:0} байт).`);
     const header=await blob.slice(0,5).text();
     if(header!=='%PDF-')throw new Error('Созданный файл не распознан как PDF.');
-    showPdfResult(blob,`Hardees-Audit-${(current.restaurant||'Restaurant').replace(/[^a-z0-9а-яё_-]/gi,'_')}-${current.date||new Date().toISOString().slice(0,10)}.pdf`);
+    showPdfResult(blob,`Отчёт-аудита-${(current.restaurant||'Ресторан').replace(/[^a-z0-9а-яё_-]/gi,'_')}-${current.date||new Date().toISOString().slice(0,10)}.pdf`);
     result.scrollIntoView({behavior:'smooth',block:'nearest'});
   }catch(e){console.error('Offline PDF generation error:',e);result.textContent='Ошибка формирования PDF: '+(e&&e.message?e.message:'неизвестная ошибка');alert('Не удалось сформировать PDF: '+(e&&e.message?e.message:'неизвестная ошибка'));}
   finally{button.disabled=false;button.textContent=original;}
 }
 function mailDraft(){readMeta();let recipients=document.getElementById('recipients').value.split(/[;,\n]/).map(x=>x.trim()).filter(Boolean);let subject=encodeURIComponent((defaultSettings().subject||document.getElementById('mailSubject').value)+' — '+current.restaurant+' — '+current.date);let body=encodeURIComponent(`Добрый день!\n\nНаправляю результаты аудита ресторана ${current.restaurant} от ${current.date}.\nИтоговая оценка: ${calc().pct.toFixed(1)}% (${calc().grade}).\n\nPDF-отчёт необходимо прикрепить вручную после сохранения через «Сформировать PDF».`);location.href=`mailto:${recipients.join(',')}?subject=${subject}&body=${body}`}
 async function finalize(){readMeta();current.signerName=document.getElementById('signerName').value;if(!current.signerName.trim()||!current.signature){alert('Для завершения аудита укажите ФИО менеджера и добавьте его подпись.');return}if(!confirm('Завершить аудит? После этого он будет отмечен как финальный.'))return;current.status='final';current.finalizedAt=new Date().toISOString();await putAudit();updateStats();document.getElementById('auditStatus').textContent='Завершён';alert('Аудит завершён. Теперь сформируйте PDF и отправьте его получателям.');}
-function init(){document.getElementById('newAudit').onclick=()=>{current=blankAudit();let s=defaultSettings();if(s.restaurants.length)current.restaurant=s.restaurants[0];openAudit(current)};document.getElementById('backHome').onclick=()=>{readMeta();saveSoon();show('home')};document.getElementById('historyBtn').onclick=()=>{show('history');renderHistory()};document.getElementById('historyBack').onclick=()=>show('home');document.getElementById('navHome').onclick=()=>show('home');document.getElementById('navHistory').onclick=()=>{show('history');renderHistory()};document.getElementById('navSettings').onclick=()=>{let s=defaultSettings();document.getElementById('restaurantSettings').value=s.restaurants.join('\n');document.getElementById('recipientSettings').value=s.recipients;document.getElementById('subjectSettings').value=s.subject||'Результаты аудита ресторана';document.getElementById('questionsEditor').value=JSON.stringify(questionsData,null,2);document.getElementById('gradeSettings').value=JSON.stringify(s.grades||{A:100,B:90,C:82,F:0},null,2);show('settings')};document.getElementById('settingsBack').onclick=()=>show('home');document.getElementById('saveSettings').onclick=()=>{try{let q=JSON.parse(document.getElementById('questionsEditor').value),g=JSON.parse(document.getElementById('gradeSettings').value);if(!Array.isArray(q.sections)||!q.sections.length||q.sections.some(s=>!s.title||!Array.isArray(s.questions)))throw Error('Проверьте структуру разделов и вопросов.');if(Object.values(g).some(v=>typeof v!=='number'||v<0||v>100))throw Error('Пороги Grade должны быть числами от 0 до 100.');localStorage.setItem('hardees-audit-custom-questions',JSON.stringify(q));questionsData=q;saveSettingsData({restaurants:document.getElementById('restaurantSettings').value.split('\n').map(x=>x.trim()).filter(Boolean),recipients:document.getElementById('recipientSettings').value,subject:document.getElementById('subjectSettings').value,grades:g});alert('Все настройки сохранены на этом устройстве. Новые аудиты будут использовать обновлённую структуру.');}catch(e){alert('Не удалось сохранить: '+e.message)}};document.getElementById('formatQuestions').onclick=()=>{try{document.getElementById('questionsEditor').value=JSON.stringify(JSON.parse(document.getElementById('questionsEditor').value),null,2);alert('JSON корректен.');}catch(e){alert('Ошибка JSON: '+e.message)}};document.getElementById('downloadQuestions').onclick=()=>downloadBlob(document.getElementById('questionsEditor').value,'hardees-audit-questions.json','application/json');document.getElementById('uploadQuestions').onchange=async e=>{let f=e.target.files[0];if(f){document.getElementById('questionsEditor').value=JSON.stringify(JSON.parse(await f.text()),null,2);e.target.value=''}};document.getElementById('resetQuestions').onclick=async()=>{if(confirm('Вернуть исходную структуру вопросов?')){localStorage.removeItem('hardees-audit-custom-questions');questionsData=await (await fetch('questions.json')).json();document.getElementById('questionsEditor').value=JSON.stringify(questionsData,null,2)}};document.getElementById('settingsBackup').onclick=async()=>{let payload={audits:await allAudits(),settings:defaultSettings(),customQuestions:localStorage.getItem('hardees-audit-custom-questions')};downloadBlob(JSON.stringify(payload),`hardees-audit-backup-${new Date().toISOString().slice(0,10)}.json`,'application/json')};document.getElementById('saveDraft').onclick=async()=>{readMeta();await putAudit();alert('Черновик сохранён.')};document.getElementById('finalize').onclick=finalize;document.getElementById('printReport').onclick=printReport;document.getElementById('emailDraft').onclick=mailDraft;document.getElementById('historySearch').oninput=renderHistory;document.getElementById('exportBackup').onclick=async()=>{let payload={audits:await allAudits(),settings:defaultSettings()};downloadBlob(JSON.stringify(payload),`hardees-audit-backup-${new Date().toISOString().slice(0,10)}.json`,'application/json')};document.getElementById('importBackup').onchange=async e=>{let f=e.target.files[0];if(!f)return;let d=JSON.parse(await f.text());for(let a of d.audits||[])await new Promise((res,rej)=>{let r=tx('readwrite').put(a);r.onsuccess=res;r.onerror=rej});if(d.settings)saveSettingsData(d.settings);await updateStats();alert('Резервная копия импортирована.');e.target.value=''};document.getElementById('restaurant').onchange=()=>{let el=document.getElementById('restaurant');if(el.value==='__custom'){let name=prompt('Введите название ресторана');if(name&&name.trim()){let o=document.createElement('option');o.textContent=name.trim();o.value=name.trim();el.insertBefore(o,el.querySelector('[value=__custom]'));el.value=name.trim()}else{el.value=current.restaurant}}readMeta();scheduleSave()};['auditDate','auditor','manager','metaNote','signerName'].forEach(id=>document.getElementById(id).oninput=()=>{readMeta();scheduleSave()});setupSign();}
+function init(){document.getElementById('newAudit').onclick=()=>{current=blankAudit();let s=defaultSettings();if(s.restaurants.length)current.restaurant=s.restaurants[0];openAudit(current)};document.getElementById('backHome').onclick=()=>{readMeta();saveSoon();show('home')};document.getElementById('historyBtn').onclick=()=>{show('history');renderHistory()};document.getElementById('historyBack').onclick=()=>show('home');document.getElementById('navHome').onclick=()=>show('home');document.getElementById('navHistory').onclick=()=>{show('history');renderHistory()};document.getElementById('navSettings').onclick=()=>{let s=defaultSettings();document.getElementById('restaurantSettings').value=s.restaurants.join('\n');document.getElementById('recipientSettings').value=s.recipients;document.getElementById('subjectSettings').value=s.subject||'Результаты аудита ресторана';document.getElementById('questionsEditor').value=JSON.stringify(questionsData,null,2);document.getElementById('gradeSettings').value=JSON.stringify(s.grades||{A:100,B:90,C:82,F:0},null,2);show('settings')};document.getElementById('settingsBack').onclick=()=>show('home');document.getElementById('saveSettings').onclick=()=>{try{let q=JSON.parse(document.getElementById('questionsEditor').value),g=JSON.parse(document.getElementById('gradeSettings').value);if(!Array.isArray(q.sections)||!q.sections.length||q.sections.some(s=>!s.title||!Array.isArray(s.questions)))throw Error('Проверьте структуру разделов и вопросов.');if(Object.values(g).some(v=>typeof v!=='number'||v<0||v>100))throw Error('Пороги Grade должны быть числами от 0 до 100.');localStorage.setItem('hardees-audit-custom-questions',JSON.stringify(q));questionsData=q;saveSettingsData({restaurants:document.getElementById('restaurantSettings').value.split('\n').map(x=>x.trim()).filter(Boolean),recipients:document.getElementById('recipientSettings').value,subject:document.getElementById('subjectSettings').value,grades:g});alert('Все настройки сохранены на этом устройстве. Новые аудиты будут использовать обновлённую структуру.');}catch(e){alert('Не удалось сохранить: '+e.message)}};document.getElementById('formatQuestions').onclick=()=>{try{document.getElementById('questionsEditor').value=JSON.stringify(JSON.parse(document.getElementById('questionsEditor').value),null,2);alert('JSON корректен.');}catch(e){alert('Ошибка JSON: '+e.message)}};document.getElementById('downloadQuestions').onclick=()=>downloadBlob(document.getElementById('questionsEditor').value,'hardees-audit-questions.json','application/json');document.getElementById('uploadQuestions').onchange=async e=>{let f=e.target.files[0];if(f){document.getElementById('questionsEditor').value=JSON.stringify(JSON.parse(await f.text()),null,2);e.target.value=''}};document.getElementById('resetQuestions').onclick=async()=>{if(confirm('Вернуть исходную структуру вопросов?')){localStorage.removeItem('hardees-audit-custom-questions');questionsData=await (await fetch('questions.json')).json();document.getElementById('questionsEditor').value=JSON.stringify(questionsData,null,2)}};document.getElementById('settingsBackup').onclick=async()=>{let payload={audits:await allAudits(),settings:defaultSettings(),customQuestions:localStorage.getItem('hardees-audit-custom-questions')};downloadBlob(JSON.stringify(payload),`hardees-audit-backup-${new Date().toISOString().slice(0,10)}.json`,'application/json')};document.getElementById('saveDraft').onclick=async()=>{readMeta();await putAudit();alert('Черновик сохранён.')};document.getElementById('finalize').onclick=finalize;document.getElementById('printReport').onclick=printReport;document.getElementById('emailDraft').onclick=mailDraft;document.getElementById('historySearch').oninput=renderHistory;document.getElementById('historyRestaurantFilter').onchange=renderHistory;document.getElementById('exportBackup').onclick=async()=>{let payload={audits:await allAudits(),settings:defaultSettings()};downloadBlob(JSON.stringify(payload),`hardees-audit-backup-${new Date().toISOString().slice(0,10)}.json`,'application/json')};document.getElementById('importBackup').onchange=async e=>{let f=e.target.files[0];if(!f)return;let d=JSON.parse(await f.text());for(let a of d.audits||[])await new Promise((res,rej)=>{let r=tx('readwrite').put(a);r.onsuccess=res;r.onerror=rej});if(d.settings)saveSettingsData(d.settings);await updateStats();alert('Резервная копия импортирована.');e.target.value=''};document.getElementById('restaurant').onchange=()=>{let el=document.getElementById('restaurant');if(el.value==='__custom'){let name=prompt('Введите название ресторана');if(name&&name.trim()){let o=document.createElement('option');o.textContent=name.trim();o.value=name.trim();el.insertBefore(o,el.querySelector('[value=__custom]'));el.value=name.trim()}else{el.value=current.restaurant}}readMeta();scheduleSave()};['auditDate','auditor','manager','metaNote','signerName'].forEach(id=>document.getElementById(id).oninput=()=>{readMeta();scheduleSave()});setupSign();}
 function downloadBlob(txt,name,type){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([txt],{type}));a.href=u;a.download=name;a.click();URL.revokeObjectURL(u)}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;document.getElementById('installBtn').style.display='block'});document.getElementById('installBtn').onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null}};
 (async()=>{try{questionsData=await loadQuestions();questionsData=activeQuestions();await openDB();init();await updateStats();}catch(e){console.error(e);alert('Не удалось загрузить приложение или локальное хранилище. Откройте его через веб-сервер/HTTPS, а не как локальный файл.')}})();
