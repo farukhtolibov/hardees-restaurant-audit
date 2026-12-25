@@ -1,4 +1,4 @@
-const CACHE = 'hardees-audit-v5';
+const CACHE = 'hardees-audit-v6';
 const APP_FILES = ['./', './index.html', './questions.json', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
@@ -23,8 +23,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
-
-  // Do not intercept third-party requests (PDFMake CDN, etc.).
+  // External PDF CDN requests must bypass this service worker.
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
   const isNavigation = request.mode === 'navigate' ||
