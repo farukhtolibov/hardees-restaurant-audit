@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#b5121b"><meta name="description" content="Мобильное приложение для аудитов ресторанов Hardee's"><link rel="manifest" href="manifest.webmanifest"><title>Hardee's Audit</title>
 <style>
-:root{--red:#b5121b;--ink:#171717;--muted:#69707a;--line:#e6e8eb;--bg:#f5f6f8;--white:#fff;--green:#147a46;--amber:#a86400;--shadow:0 5px 20px #1717170b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.top{background:#171717;color:white;padding:15px max(16px,calc((100vw - 900px)/2));display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}.brand{font-weight:900;letter-spacing:.3px}.brand b{color:#ef3c45}.top small{color:#c8c8c8}.wrap{max-width:900px;margin:auto;padding:18px 14px 100px}.hero{background:linear-gradient(130deg,#191919,#333);color:white;padding:22px;border-radius:18px;margin:4px 0 18px}.hero h1{font-size:24px;margin:0 0 5px}.hero p{margin:0;color:#d0d0d0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat,.card,.qcard{background:white;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow)}.stat strong{font-size:23px;display:block}.stat span,.muted{color:var(--muted);font-size:13px}.card{margin:12px 0}.card h2{font-size:18px;margin:0 0 12px}.field{display:flex;flex-direction:column;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:13px}.field input,.field textarea,.field select,.qcomment{width:100%;border:1px solid #d8dce1;border-radius:10px;padding:11px;background:white;color:var(--ink);min-height:43px}.field textarea,.qcomment{min-height:75px;resize:vertical}.btn{border:0;border-radius:11px;padding:12px 16px;font-weight:750;background:var(--red);color:white}.btn.secondary{background:#f0f1f3;color:#222;border:1px solid #e1e3e6}.btn.dark{background:#191919}.btn.danger{background:#fff0f0;color:#a10d15;border:1px solid #f2c6c9}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.progress{height:8px;background:#eceef0;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;background:var(--red)}.qcard{margin:10px 0;padding:14px}.qid{font-size:12px;color:var(--red);font-weight:850}.qtitle{font-weight:700;margin:4px 0 12px}.opts{display:flex;gap:7px;flex-wrap:wrap}.opts label{border:1px solid #dfe2e6;padding:9px 12px;border-radius:9px;font-weight:650;font-size:13px}.opts input{accent-color:var(--red)}.opts label:has(input:checked){border-color:var(--red);background:#fff2f2;color:#9f1018}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:10px 0}.photos{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.photos img{width:78px;height:78px;object-fit:cover;border-radius:9px;border:1px solid var(--line)}.photoitem{position:relative}.photoitem button{position:absolute;right:-6px;top:-6px;border:0;border-radius:50%;background:#222;color:white;width:22px;height:22px}.upload{display:inline-flex;align-items:center;gap:6px;border:1px dashed #aeb4bb;border-radius:9px;padding:9px 11px;color:#41464d;font-size:13px;font-weight:650}.upload input{display:none}.tabs{display:flex;gap:6px;overflow:auto;margin:10px 0 15px}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:700}.tabs button.active{background:#1b1b1b;color:white;border-color:#1b1b1b}.hidden{display:none!important}.score{display:flex;align-items:center;gap:16px}.score .big{font-size:36px;font-weight:900}.grade{padding:5px 10px;border-radius:7px;background:#f0f1f3;font-weight:900}.finding{border-left:4px solid var(--red);padding:9px 12px;background:#fff7f7;border-radius:0 9px 9px 0;margin:8px 0}.sig{width:100%;height:160px;border:1px dashed #969da5;border-radius:10px;touch-action:none;background:#fff}.footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px max(12px,calc((100vw - 900px)/2));display:flex;gap:8px;z-index:4}.footer button{flex:1}.small{font-size:12px;color:var(--muted)}.history-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.badge{font-size:11px;padding:4px 8px;border-radius:20px;background:#eef0f2}.note{padding:12px;background:#fff8e9;border:1px solid #f2dfb8;border-radius:10px;color:#6f4a0b;font-size:13px}.print-only{display:none}
+:root{--red:#b5121b;--ink:#171717;--muted:#69707a;--line:#e6e8eb;--bg:#f5f6f8;--white:#fff;--green:#147a46;--amber:#a86400;--shadow:0 5px 20px #1717170b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.top{background:#171717;color:white;padding:15px max(16px,calc((100vw - 900px)/2));display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}.brand{font-weight:900;letter-spacing:.3px}.brand b{color:#ef3c45}.top small{color:#c8c8c8}.wrap{max-width:900px;margin:auto;padding:18px 14px 100px}.hero{background:linear-gradient(130deg,#191919,#333);color:white;padding:22px;border-radius:18px;margin:4px 0 18px}.hero h1{font-size:24px;margin:0 0 5px}.hero p{margin:0;color:#d0d0d0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat,.card,.qcard{background:white;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow)}.stat strong{font-size:23px;display:block}.stat span,.muted{color:var(--muted);font-size:13px}.card{margin:12px 0}.card h2{font-size:18px;margin:0 0 12px}.field{display:flex;flex-direction:column;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:13px}.field input,.field textarea,.field select,.qcomment{width:100%;border:1px solid #d8dce1;border-radius:10px;padding:11px;background:white;color:var(--ink);min-height:43px}.field textarea,.qcomment{min-height:75px;resize:vertical}.btn{border:0;border-radius:11px;padding:12px 16px;font-weight:750;background:var(--red);color:white}.btn.secondary{background:#f0f1f3;color:#222;border:1px solid #e1e3e6}.btn.dark{background:#191919}.btn.danger{background:#fff0f0;color:#a10d15;border:1px solid #f2c6c9}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.progress{height:8px;background:#eceef0;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;background:var(--red)}.qcard{margin:10px 0;padding:14px}.qid{font-size:12px;color:var(--red);font-weight:850}.qtitle{font-weight:700;margin:4px 0 12px}.opts{display:flex;gap:7px;flex-wrap:wrap}.opts label{border:1px solid #dfe2e6;padding:9px 12px;border-radius:9px;font-weight:650;font-size:13px}.opts input{accent-color:var(--red)}.opts label:has(input:checked){border-color:var(--red);background:#fff2f2;color:#9f1018}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:10px 0}.photos{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.photos img{width:78px;height:78px;object-fit:cover;border-radius:9px;border:1px solid var(--line)}.photoitem{position:relative}.photoitem button{position:absolute;right:-6px;top:-6px;border:0;border-radius:50%;background:#222;color:white;width:22px;height:22px}.upload{display:inline-flex;align-items:center;gap:6px;border:1px dashed #aeb4bb;border-radius:9px;padding:9px 11px;color:#41464d;font-size:13px;font-weight:650}.upload input{display:none}.tabs{display:flex;gap:6px;overflow:auto;margin:10px 0 15px}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:700}.tabs button.active{background:#1b1b1b;color:white;border-color:#1b1b1b}.hidden{display:none!important}.score{display:flex;align-items:center;gap:16px}.score .big{font-size:36px;font-weight:900}.grade{padding:5px 10px;border-radius:7px;background:#f0f1f3;font-weight:900}.finding{border-left:4px solid var(--red);padding:9px 12px;background:#fff7f7;border-radius:0 9px 9px 0;margin:8px 0}.sig{width:100%;height:160px;border:1px dashed #969da5;border-radius:10px;touch-action:none;background:#fff}.footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px max(12px,calc((100vw - 900px)/2));display:flex;gap:8px;z-index:4}.footer button{flex:1}.small{font-size:12px;color:var(--muted)}.history-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.badge{font-size:11px;padding:4px 8px;border-radius:20px;background:#eef0f2}.note{padding:12px;background:#fff8e9;border:1px solid #f2dfb8;border-radius:10px;color:#6f4a0b;font-size:13px}.print-only{display:none}.pdf-result{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pdf-result:empty{display:none}.pdf-result a{display:inline-flex;align-items:center;padding:11px 14px;border-radius:10px;background:#191919;color:#fff;font-weight:750;text-decoration:none}.pdf-result button{border:0;border-radius:10px;padding:11px 14px;background:#f0f1f3;color:#222;font-weight:750}
 @media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding-top:24px}.qcard{padding:17px}}
 @media print{body{background:white;font-size:11px}.top,.footer,.no-print,.tabs,.actions{display:none!important}.wrap{max-width:none;padding:0}.hero{background:white;color:black;border:0;padding:0}.hero p{color:#333}.card,.qcard{box-shadow:none;break-inside:avoid;border:1px solid #ddd}.print-only{display:block}.photos img{width:90px;height:90px}.qcard{margin:5px 0;padding:8px}.field{margin:4px 0}.sig{height:90px}.report-head{display:flex;justify-content:space-between;border-bottom:2px solid #b5121b;padding-bottom:10px;margin-bottom:10px}}
 </style></head><body>
@@ -11,13 +11,13 @@
 <section id="editor" class="hidden"><div class="section-head"><div><div class="muted" id="auditStatus">Черновик</div><h2 id="editorTitle" style="margin:2px 0">Новый аудит</h2></div><button class="btn secondary no-print" id="backHome">Закрыть</button></div><div class="card no-print"><div class="grid"><div class="field"><label>Ресторан</label><select id="restaurant"><option>HRD TSM</option><option>Chimgan</option><option>Koratash</option><option>Seoul Moon</option><option>C1</option></select></div><div class="field"><label>Дата аудита</label><input type="date" id="auditDate"></div><div class="field"><label>Аудитор</label><input id="auditor" placeholder="ФИО аудитора"></div><div class="field"><label>Дежурный менеджер</label><input id="manager" placeholder="ФИО менеджера"></div></div><div class="field"><label>Дополнительная информация / Cost center</label><input id="metaNote" placeholder="Необязательно"></div></div><div class="grid" id="liveStats"><div class="stat"><strong id="liveScore">—</strong><span>Текущая оценка</span></div><div class="stat"><strong id="liveGrade">—</strong><span>Оценка</span></div><div class="stat"><strong id="answered">0 / 93</strong><span>Заполнено пунктов</span></div><div class="stat"><strong id="failed">0</strong><span>Замечания</span></div></div><div class="progress"><i id="allProgress" style="width:0%"></i></div><div class="tabs no-print" id="sectionTabs"></div><div id="questionArea"></div>
 <div class="card" id="summaryCard"><h2>Итог аудита</h2><div class="score"><div class="big" id="summaryScore">—</div><div><div class="grade" id="summaryGrade">—</div><div class="small" id="summaryPoints"></div></div></div><div id="sectionScores"></div><div id="findings"></div></div>
 <div class="card no-print"><h2>Подтверждение дежурного менеджера</h2><p class="small">Менеджер подтверждает, что ознакомился с результатами аудита и замечаниями.</p><div class="field"><label>ФИО менеджера</label><input id="signerName" placeholder="ФИО менеджера"></div><canvas class="sig" id="signature"></canvas><div class="actions"><button class="btn secondary" id="clearSign">Очистить подпись</button><span class="small" id="signState">Подпись не добавлена</span></div><div class="small">Эта подпись является подтверждением внутри приложения, а не сертифицированной электронной подписью.</div></div>
-<div class="card no-print"><h2>Отправка отчёта</h2><div class="field"><label>Адреса получателей (через запятую)</label><textarea id="recipients" placeholder="manager@example.com, operations@example.com"></textarea></div><div class="field"><label>Тема письма</label><input id="mailSubject" value="Результаты аудита ресторана"></div><div class="actions"><button class="btn" id="printReport">Сформировать PDF / Печать</button><button class="btn secondary" id="emailDraft">Подготовить письмо</button></div><p class="small">PDF будет сформирован прямо в приложении. На iPhone после создания можно сохранить файл в «Файлы» или отправить через меню «Поделиться». Отправка по email выполняется вручную.</p></div>
+<div class="card no-print"><h2>Отправка отчёта</h2><div class="field"><label>Адреса получателей (через запятую)</label><textarea id="recipients" placeholder="manager@example.com, operations@example.com"></textarea></div><div class="field"><label>Тема письма</label><input id="mailSubject" value="Результаты аудита ресторана"></div><div class="actions"><button class="btn" id="printReport">Сформировать PDF</button><button class="btn secondary" id="emailDraft">Подготовить письмо</button></div><div id="pdfResult" class="pdf-result" aria-live="polite"></div><p class="small">После формирования нажмите «Открыть PDF» или «Поделиться PDF». На iPhone в меню «Поделиться» выберите «Сохранить в Файлы».</p></div>
 <div class="actions no-print"><button class="btn secondary" id="saveDraft">Сохранить черновик</button><button class="btn dark" id="finalize">Завершить аудит</button></div><div class="print-only"><h3>Подпись дежурного менеджера</h3><div id="printedSigner"></div><img id="printedSignature" style="max-width:260px;max-height:100px"></div>
 </section>
 <section id="history" class="hidden"><div class="section-head"><h2>История аудитов</h2><button class="btn secondary" id="historyBack">Назад</button></div><div class="field"><input id="historySearch" placeholder="Поиск по ресторану или аудитору"></div><div id="historyList" class="card"></div><div class="actions"><button class="btn secondary" id="exportBackup">Экспорт резервной копии</button><label class="upload">Импорт копии<input type="file" id="importBackup" accept="application/json"></label></div></section>
 <section id="settings" class="hidden"><h2>Настройки и управление аудитом</h2><div class="note">Изменения применяются на этом устройстве. Перед серьёзным редактированием экспортируйте резервную копию в разделе «История».</div><div class="card"><h2>Рестораны</h2><p class="small">Добавляйте, переименовывайте или удаляйте рестораны — по одному названию в строке. Удаление из списка не удаляет уже сохранённые аудиты.</p><div class="field"><label>Список ресторанов</label><textarea id="restaurantSettings" rows="7"></textarea></div></div><div class="card"><h2>Получатели отчётов</h2><div class="field"><label>Email по умолчанию (через запятую или точку с запятой)</label><textarea id="recipientSettings" rows="3"></textarea></div><div class="field"><label>Тема письма</label><input id="subjectSettings" value="Результаты аудита ресторана"></div></div><div class="card"><h2>Разделы и вопросы аудита</h2><p class="small">Полный редактор структуры: названия разделов, тексты вопросов, порядок, варианты ответов, вес баллов и признак Autofail. Формат JSON. После изменения приложение проверит структуру перед сохранением.</p><div class="actions"><button class="btn secondary" id="downloadQuestions">Экспортировать структуру JSON</button><label class="upload">Импортировать JSON<input type="file" id="uploadQuestions" accept="application/json"></label></div><div class="field"><label>Редактор структуры аудита (JSON)</label><textarea id="questionsEditor" rows="16" spellcheck="false" style="font-family:ui-monospace,monospace;font-size:12px"></textarea></div><div class="actions"><button class="btn secondary" id="formatQuestions">Проверить и форматировать JSON</button><button class="btn danger" id="resetQuestions">Вернуть исходные вопросы</button></div></div><div class="card"><h2>Правила оценки</h2><p class="small">Пороги Grade задаются в процентах. Autofail — отдельный признак в вопросе (поле autofail: true).</p><div class="field"><label>Пороги Grade (JSON, от максимального к минимальному)</label><textarea id="gradeSettings" rows="5" spellcheck="false">{"A":100,"B":90,"C":82,"F":0}</textarea></div></div><div class="card"><h2>Данные и резервное копирование</h2><p class="small">Аудиты, фотографии и подписи хранятся локально в браузере. Экспортируйте резервную копию перед очисткой данных или переносом на другой телефон.</p><div class="actions"><button class="btn secondary" id="settingsBackup">Скачать резервную копию</button></div></div><div class="actions"><button class="btn" id="saveSettings">Сохранить все настройки</button><button class="btn secondary" id="settingsBack">Назад</button></div></section>
 </main><nav class="footer no-print"><button class="btn secondary" id="navHome">Главная</button><button class="btn secondary" id="navHistory">История</button><button class="btn secondary" id="navSettings">Настройки</button></nav>
-<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js');</script>
+<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js?v=5');</script>
 <script>
 const DB='hardees-audit-db', STORE='audits', SETTINGS='hardees-audit-settings'; let db, current=null, activeSection=0, deferredPrompt=null, questionsData=null;
 async function loadQuestions(){if(window.AUDIT_DATA) return window.AUDIT_DATA; const r=await fetch('questions.json'); return await r.json()}
@@ -41,7 +41,7 @@ function fillMeta(){let rs=defaultSettings().restaurants;let sel=document.getEle
 function readMeta(){current.restaurant=document.getElementById('restaurant').value;current.date=document.getElementById('auditDate').value;current.auditor=document.getElementById('auditor').value;current.manager=document.getElementById('manager').value;current.note=document.getElementById('metaNote').value;current.signerName=document.getElementById('signerName').value;}
 function renderTabs(){let el=document.getElementById('sectionTabs');el.innerHTML=questionsData.sections.map((s,i)=>`<button class="${i===activeSection?'active':''}" data-i="${i}">${escapeHtml(s.id)}</button>`).join('');el.querySelectorAll('button').forEach(b=>b.onclick=()=>{readMeta();activeSection=+b.dataset.i;renderTabs();renderQuestions();window.scrollTo(0,0)})}
 function renderQuestions(){let s=questionsData.sections[activeSection];document.getElementById('questionArea').innerHTML=`<div class="section-head"><div><div class="muted">${escapeHtml(s.id)}</div><h2 style="font-size:17px;margin:2px 0">${escapeHtml(s.title)}</h2></div><span class="badge">${activeSection+1} / ${questionsData.sections.length}</span></div>`+s.questions.map(q=>{let val=current.answers[q.row]||'',photos=(current.photos[q.row]||[]).map(p=>typeof p==='string'?{data:p,takenAt:null}:p);return `<article class="qcard" data-row="${q.row}"><div class="qid">${escapeHtml(q.id)} ${q.points===0?'<span class="badge">Информационный пункт</span>':`<span class="badge">Вес: ${q.points} балл.</span>`}</div><div class="qtitle">${escapeHtml(q.text)}</div><div class="opts">${q.options.map(o=>`<label><input type="radio" name="q${q.row}" value="${o}" ${val===o?'checked':''}> ${o==='N/A'?'N/A':o}</label>`).join('')}</div><div class="field"><label>Комментарий аудитора</label><textarea class="qcomment" placeholder="Опишите замечание или комментарий...">${escapeHtml(current.comments[q.row]||'')}</textarea></div><div class="qmeta"><span>${q.points>0?'Баллы учитываются в итоговой оценке':'Не влияет на итоговую оценку'}</span><span>${photos.length} фото</span></div><div class="photos">${photos.map((ph,i)=>`<div class="photoitem"><img src="${ph.data}" alt="Фото ${i+1}"><div class="small">${ph.takenAt?'Снято: '+new Date(ph.takenAt).toLocaleString('ru-RU'):'Время не записано (старое фото)'}</div><button type="button" data-remove="${i}" aria-label="Удалить фото">×</button></div>`).join('')}</div><label class="upload">📷 Добавить фото<input type="file" accept="image/*" capture="environment" multiple></label></article>`}).join('')+`<div class="actions no-print"><button class="btn secondary" id="prevSection" ${activeSection===0?'disabled':''}>← Предыдущий раздел</button><button class="btn" id="nextSection">${activeSection===questionsData.sections.length-1?'К итогам':'Следующий раздел →'}</button></div>`;
-let area=document.getElementById('questionArea');area.querySelectorAll('.qcard').forEach(card=>{let row=card.dataset.row;card.querySelectorAll('input[type=radio]').forEach(inp=>inp.onchange=()=>{current.answers[row]=inp.value;updateScore();scheduleSave()});card.querySelector('textarea').oninput=e=>{current.comments[row]=e.target.value;scheduleSave()};card.querySelector('input[type=file]').onchange=async e=>{let files=[...e.target.files];for(let f of files){let takenAt=new Date((f.lastModified&&f.lastModified>0)?f.lastModified:Date.now()).toISOString();let data=await resizeImage(f,takenAt);current.photos[row]??=[];current.photos[row].push({data,takenAt})}renderQuestions();updateScore();scheduleSave()};card.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{current.photos[row].splice(+b.dataset.remove,1);renderQuestions();scheduleSave()})});document.getElementById('prevSection').onclick=()=>{readMeta();activeSection=Math.max(0,activeSection-1);renderTabs();renderQuestions();window.scrollTo(0,0)};document.getElementById('nextSection').onclick=()=>{readMeta();if(activeSection<questionsData.sections.length-1){activeSection++;renderTabs();renderQuestions();window.scrollTo(0,0)}else document.getElementById('summaryCard').scrollIntoView({behavior:'smooth'})};}
+let area=document.getElementById('questionArea');area.querySelectorAll('.qcard').forEach(card=>{let row=card.dataset.row;card.querySelectorAll('input[type=radio]').forEach(inp=>inp.onchange=()=>{current.answers[row]=inp.value;updateScore();scheduleSave()});card.querySelector('textarea').oninput=e=>{current.comments[row]=e.target.value;scheduleSave()};card.querySelector('input[type=file]').onchange=async e=>{let files=[...e.target.files];for(let f of files){let takenAt=new Date().toISOString();let data=await resizeImage(f,takenAt);current.photos[row]??=[];current.photos[row].push({data,takenAt})}renderQuestions();updateScore();scheduleSave()};card.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{current.photos[row].splice(+b.dataset.remove,1);renderQuestions();scheduleSave()})});document.getElementById('prevSection').onclick=()=>{readMeta();activeSection=Math.max(0,activeSection-1);renderTabs();renderQuestions();window.scrollTo(0,0)};document.getElementById('nextSection').onclick=()=>{readMeta();if(activeSection<questionsData.sections.length-1){activeSection++;renderTabs();renderQuestions();window.scrollTo(0,0)}else document.getElementById('summaryCard').scrollIntoView({behavior:'smooth'})};}
 function resizeImage(file,takenAt){return new Promise((res,rej)=>{const img=new Image(),url=URL.createObjectURL(file);img.onload=()=>{let max=1500,scale=Math.min(1,max/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);let ctx=c.getContext('2d');ctx.drawImage(img,0,0,c.width,c.height);let label='Снято: '+new Date(takenAt).toLocaleString('ru-RU');let fs=Math.max(18,Math.round(c.width*.022));ctx.font=`bold ${fs}px Arial`;let pad=Math.round(fs*.55),h=fs+pad*2;ctx.fillStyle='rgba(0,0,0,.68)';ctx.fillRect(0,c.height-h,c.width,h);ctx.fillStyle='#fff';ctx.textBaseline='middle';ctx.fillText(label,pad,c.height-h/2);URL.revokeObjectURL(url);res(c.toDataURL('image/jpeg',.82))};img.onerror=rej;img.src=url})}
 function photoData(p){return typeof p==='string'?p:p.data}
 function photoTime(p){return typeof p==='string'?null:p.takenAt}
@@ -51,52 +51,205 @@ function setupSign(){let c=document.getElementById('signature'),ctx=c.getContext
 async function updateStats(){let a=await allAudits();document.getElementById('totalAudits').textContent=a.length;document.getElementById('draftAudits').textContent=a.filter(x=>x.status!=='final').length;document.getElementById('recentList').innerHTML=a.sort((x,y)=>y.updatedAt?.localeCompare(x.updatedAt||'')||0).slice(0,5).map(x=>`<div class="history-item"><div><b>${escapeHtml(x.restaurant)}</b><div class="small">${escapeHtml(x.date)} · ${escapeHtml(x.auditor||'Без аудитора')}</div></div><button class="btn secondary" data-open="${x.id}">Открыть</button></div>`).join('')||'Пока нет сохранённых аудитов.';document.querySelectorAll('[data-open]').forEach(b=>b.onclick=async()=>openAudit(a.find(x=>x.id===b.dataset.open)))}
 async function renderHistory(){let a=await allAudits();let q=document.getElementById('historySearch').value.toLowerCase();a=a.filter(x=>(x.restaurant+' '+x.auditor+' '+x.date).toLowerCase().includes(q)).sort((x,y)=>(y.updatedAt||'').localeCompare(x.updatedAt||''));document.getElementById('historyList').innerHTML=a.map(x=>{let c=scoreFor(x);return `<div class="history-item"><div><b>${escapeHtml(x.restaurant)}</b><div class="small">${escapeHtml(x.date)} · ${escapeHtml(x.auditor||'—')} · ${x.status==='final'?'Завершён':'Черновик'}</div><span class="badge">${c.pct.toFixed(1)}% · ${c.grade}</span></div><div class="actions"><button class="btn secondary" data-hopen="${x.id}">Открыть</button><button class="btn secondary" data-dup="${x.id}">Копия</button></div></div>`}).join('')||'<p class="muted">Аудиты не найдены.</p>';document.querySelectorAll('[data-hopen]').forEach(b=>b.onclick=()=>openAudit(a.find(x=>x.id===b.dataset.hopen)));document.querySelectorAll('[data-dup]').forEach(b=>b.onclick=async()=>{let old=a.find(x=>x.id===b.dataset.dup),copy=JSON.parse(JSON.stringify(old));copy.id=newId();copy.status='draft';copy.signature='';copy.signerName='';copy.date=new Date().toISOString().slice(0,10);copy.createdAt=new Date().toISOString();await new Promise((res,rej)=>{let r=tx('readwrite').add(copy);r.onsuccess=res;r.onerror=rej});openAudit(copy)})}
 function scoreFor(a){let save=current;current=a;let c=calc();current=save;return c}
-function reportHtml(){readMeta();let c=calc();let parts=`<div class="report-head"><div><h1>HARD<strong style="color:#b5121b">EE'S</strong> — ОТЧЁТ АУДИТА</h1><div>Ресторан: ${escapeHtml(current.restaurant)} · Дата: ${escapeHtml(current.date)}</div><div>Аудитор: ${escapeHtml(current.auditor)} · Дежурный менеджер: ${escapeHtml(current.manager)}</div><div>${escapeHtml(current.note)}</div></div><h2>${c.pct.toFixed(1)}% · ${c.grade}</h2><p>Баллы: ${c.earned.toFixed(1)} / ${c.possible.toFixed(1)} ${c.autofail?'· AUTOF​​AIL':''}</p></div>`;for(const s of questionsData.sections){parts+=`<h2>${escapeHtml(s.id)} — ${escapeHtml(s.title)}</h2>`;for(const q of s.questions){let a=current.answers[q.row]||'Не заполнено',comment=current.comments[q.row]||'',photos=current.photos[q.row]||[];parts+=`<div class="qcard"><b>${escapeHtml(q.id)}.</b> ${escapeHtml(q.text)}<div>Ответ: <b>${escapeHtml(a)}</b> · Вес: ${q.points}</div>${comment?`<div>Комментарий: ${escapeHtml(comment)}</div>`:''}${photos.length?`<div class="photos">${photos.map(p=>`<div style="display:inline-block;margin:4px;vertical-align:top"><img src="${photoData(p)}" style="max-width:220px;max-height:180px;display:block"><small>${photoTime(p)?'Снято: '+new Date(photoTime(p)).toLocaleString('ru-RU'):'Время съёмки не записано'}</small></div>`).join('')}</div>`:''}</div>`}}parts+=`<h2>Подтверждение менеджера</h2><p>ФИО: ${escapeHtml(current.signerName||current.manager)} · Дата: ${new Date().toLocaleString('ru-RU')}</p>${current.signature?`<img src="${current.signature}" style="max-width:280px;max-height:100px">`:''}`;return parts}
+let pdfMakeLoadPromise=null;
+let lastPdfBlob=null;
+let lastPdfFile=null;
+let lastPdfUrl=null;
+
+function loadScriptOnce(src){
+  return new Promise((resolve,reject)=>{
+    const existing=[...document.scripts].find(x=>x.src===src);
+    if(existing){
+      if(existing.dataset.loaded==='yes'){resolve();return;}
+      existing.addEventListener('load',resolve,{once:true});
+      existing.addEventListener('error',()=>reject(new Error('Не удалось загрузить библиотеку PDF: '+src)),{once:true});
+      return;
+    }
+    const script=document.createElement('script');
+    script.src=src;script.async=true;script.crossOrigin='anonymous';
+    script.onload=()=>{script.dataset.loaded='yes';resolve();};
+    script.onerror=()=>reject(new Error('Не удалось загрузить библиотеку PDF. Проверьте интернет-соединение и повторите попытку.'));
+    document.head.appendChild(script);
+  });
+}
+
+async function ensurePdfMake(){
+  if(pdfMakeLoadPromise)return pdfMakeLoadPromise;
+  pdfMakeLoadPromise=(async()=>{
+    const base='https://cdn.jsdelivr.net/npm/pdfmake@0.2.20/build/';
+    if(!window.pdfMake)await loadScriptOnce(base+'pdfmake.min.js');
+    if(!window.pdfMake||!window.pdfMake.vfs)await loadScriptOnce(base+'vfs_fonts.js');
+    if(!window.pdfMake||typeof window.pdfMake.createPdf!=='function'||!window.pdfMake.vfs){
+      throw new Error('PDF-модуль загрузился не полностью. Обновите страницу при стабильном интернете.');
+    }
+    window.pdfMake.fonts={Roboto:{normal:'Roboto-Regular.ttf',bold:'Roboto-Medium.ttf',italics:'Roboto-Italic.ttf',bolditalics:'Roboto-MediumItalic.ttf'}};
+    return window.pdfMake;
+  })().catch(err=>{pdfMakeLoadPromise=null;throw err;});
+  return pdfMakeLoadPromise;
+}
+
+function pdfText(value){return String(value===undefined||value===null?'':value);}
+function safePdfImage(value){
+  const src=typeof value==='string'?value:'';
+  return /^data:image\/(png|jpeg|jpg);base64,/i.test(src)?src:null;
+}
+function localDateTime(value){
+  if(!value)return 'Время не записано';
+  const d=new Date(value);
+  return Number.isNaN(d.getTime())?'Время не записано':d.toLocaleString('ru-RU');
+}
+
+function buildAuditPdfDefinition(){
+  readMeta();
+  const c=calc();
+  const content=[];
+  const photoCount=Object.values(current.photos||{}).reduce((sum,list)=>sum+(Array.isArray(list)?list.length:0),0);
+  const answeredCount=c.done;
+
+  content.push({text:"HARDy's — ОТЧЁТ АУДИТА",style:'title'});
+  content.push({text:`Ресторан: ${pdfText(current.restaurant)}    Дата аудита: ${pdfText(current.date)}`,style:'meta'});
+  content.push({text:`Аудитор: ${pdfText(current.auditor)||'—'}    Дежурный менеджер: ${pdfText(current.manager)||'—'}`,style:'meta'});
+  if(current.note)content.push({text:`Дополнительная информация / Cost center: ${pdfText(current.note)}`,style:'meta'});
+  content.push({text:'ИТОГОВАЯ ОЦЕНКА',style:'sectionTitle'});
+  content.push({columns:[
+    {width:'*',stack:[{text:`${c.pct.toFixed(1)}%`,style:'score'},{text:`Grade: ${c.grade}${c.autofail?' — AUTOfail':''}`,style:'scoreSub'}]},
+    {width:'*',stack:[{text:`${c.earned.toFixed(1)} / ${c.possible.toFixed(1)} баллов`,style:'scoreSub'},{text:`Заполнено пунктов: ${answeredCount} из ${allQuestions().length}`,style:'scoreSub'},{text:`Замечаний: ${c.failed}`,style:'scoreSub'},{text:`Фотографий: ${photoCount}`,style:'scoreSub'}]}
+  ],columnGap:16,margin:[0,0,0,10]});
+
+  content.push({text:'РЕЗУЛЬТАТЫ ПО РАЗДЕЛАМ',style:'sectionTitle'});
+  content.push({table:{headerRows:1,widths:['auto','*','auto','auto'],body:[
+    [{text:'Раздел',style:'tableHead'},{text:'Название',style:'tableHead'},{text:'Баллы',style:'tableHead'},{text:'Оценка',style:'tableHead'}],
+    ...c.sec.map(sec=>[
+      {text:pdfText(sec.name)},
+      {text:pdfText(sec.title)},
+      {text:`${sec.e.toFixed(1)} / ${sec.p.toFixed(1)}`},
+      {text:sec.p?`${sec.pct.toFixed(1)}%`:'—'}
+    ])
+  ]},layout:'lightHorizontalLines',margin:[0,0,0,12]});
+
+  for(const section of questionsData.sections){
+    content.push({text:`${pdfText(section.id)} — ${pdfText(section.title)}`,style:'sectionTitle',margin:[0,12,0,6]});
+    for(const q of section.questions){
+      const answer=current.answers&&current.answers[q.row]?current.answers[q.row]:'Не заполнено';
+      const comment=current.comments&&current.comments[q.row]?current.comments[q.row]:'';
+      const photos=Array.isArray(current.photos&&current.photos[q.row])?current.photos[q.row]:[];
+      const block=[
+        {text:[{text:`${pdfText(q.id)}. `,bold:true,color:'#B5121B'},{text:pdfText(q.text),bold:true}],style:'question'},
+        {text:`Ответ: ${pdfText(answer)}     Вес: ${Number(q.points||0).toFixed(1)} балл.`,style:'answer'}
+      ];
+      if(q.autofail)block.push({text:'Пункт с признаком Autofail',style:'warning'});
+      if(comment)block.push({text:`Комментарий: ${comment}`,style:'comment'});
+      photos.forEach((photo,index)=>{
+        const data=photoData(photo);
+        const image=safePdfImage(data);
+        const timestamp=localDateTime(photoTime(photo));
+        if(image){
+          block.push({columns:[
+            {width:190,image,fit:[180,135],margin:[0,4,8,2]},
+            {width:'*',stack:[{text:`Фото ${index+1}`,bold:true},{text:`Дата и время: ${timestamp}`,style:'smallText'},{text:'Временная отметка также нанесена на изображение при добавлении фото.',style:'smallText'}],margin:[0,8,0,0]}
+          ],columnGap:8,margin:[0,3,0,5]});
+        }else{
+          block.push({text:`Фото ${index+1}: файл изображения недоступен для включения в PDF. ${timestamp}`,style:'warning'});
+        }
+      });
+      content.push({stack:block,margin:[0,2,0,8],fillColor:'#FAFAFA',layout:'noBorders'});
+      content.push({canvas:[{type:'line',x1:0,y1:0,x2:515,y2:0,lineWidth:.35,lineColor:'#D9DDE2'}],margin:[0,1,0,6]});
+    }
+  }
+
+  content.push({text:'ПОДТВЕРЖДЕНИЕ ДЕЖУРНОГО МЕНЕДЖЕРА',style:'sectionTitle',margin:[0,12,0,6]});
+  content.push({text:`ФИО: ${pdfText(current.signerName||current.manager)||'Не указано'}`,style:'answer'});
+  content.push({text:`Дата формирования отчёта: ${new Date().toLocaleString('ru-RU')}`,style:'smallText'});
+  const sign=safePdfImage(current.signature);
+  if(sign)content.push({image:sign,fit:[240,85],margin:[0,6,0,0]});
+  else content.push({text:'Подпись в аудите не добавлена.',style:'warning',margin:[0,5,0,0]});
+
+  return {
+    pageSize:'A4',pageMargins:[36,48,36,48],
+    header:(page)=>({text:"HARDee's | Restaurant Operations Audit",alignment:'right',margin:[36,18,36,0],fontSize:7,color:'#777777'}),
+    footer:(page,pages)=>({columns:[{text:`${pdfText(current.restaurant)} · ${pdfText(current.date)}`,alignment:'left'},{text:`Страница ${page} из ${pages}`,alignment:'right'}],margin:[36,0,36,18],fontSize:7,color:'#777777'}),
+    content,
+    defaultStyle:{font:'Roboto',fontSize:8.5,color:'#202124',lineHeight:1.15},
+    styles:{
+      title:{fontSize:17,bold:true,color:'#B5121B',margin:[0,0,0,8]},
+      meta:{fontSize:9,margin:[0,1,0,2]},
+      sectionTitle:{fontSize:11,bold:true,color:'#B5121B',margin:[0,8,0,5]},
+      score:{fontSize:21,bold:true,color:'#171717'},
+      scoreSub:{fontSize:9,bold:true,margin:[0,2,0,2]},
+      tableHead:{bold:true,color:'#FFFFFF',fillColor:'#333333',fontSize:8},
+      question:{fontSize:9,bold:true,margin:[0,0,0,3]},
+      answer:{fontSize:8.5,margin:[0,1,0,2]},
+      comment:{fontSize:8.5,italics:true,color:'#444444',margin:[0,2,0,3]},
+      smallText:{fontSize:7.5,color:'#666666',margin:[0,2,0,2]},
+      warning:{fontSize:8,color:'#A86400',bold:true,margin:[0,2,0,3]}
+    }
+  };
+}
+
+function blobFromPdf(pdf){
+  return new Promise((resolve,reject)=>{
+    try{pdf.getBlob(blob=>resolve(blob));}catch(err){reject(err);}
+  });
+}
+
+function showPdfResult(blob,filename){
+  if(lastPdfUrl)URL.revokeObjectURL(lastPdfUrl);
+  lastPdfBlob=blob;
+  lastPdfFile=new File([blob],filename,{type:'application/pdf'});
+  lastPdfUrl=URL.createObjectURL(blob);
+  const box=document.getElementById('pdfResult');
+  box.innerHTML='';
+  const open=document.createElement('a');
+  open.href=lastPdfUrl;open.target='_blank';open.rel='noopener';open.download=filename;
+  open.textContent='Открыть PDF';
+  box.appendChild(open);
+  const share=document.createElement('button');
+  share.type='button';share.textContent='Поделиться PDF';
+  share.onclick=async()=>{
+    try{
+      if(navigator.share&&navigator.canShare&&navigator.canShare({files:[lastPdfFile]})){
+        await navigator.share({files:[lastPdfFile],title:'Отчёт аудита Hardee’s'});
+      }else{
+        window.open(lastPdfUrl,'_blank','noopener');
+        alert('Откройте PDF и используйте системную кнопку «Поделиться», чтобы сохранить его в «Файлы».');
+      }
+    }catch(err){if(err&&err.name!=='AbortError')alert('Не удалось открыть меню «Поделиться»: '+err.message);}
+  };
+  box.appendChild(share);
+  const info=document.createElement('span');
+  info.className='small';info.textContent=`PDF готов · ${(blob.size/1024).toFixed(0)} КБ`;
+  box.appendChild(info);
+}
+
 async function printReport(){
   const button=document.getElementById('printReport');
   const original=button.textContent;
-  button.disabled=true;button.textContent='Подготовка PDF…';
-  let div;
+  button.disabled=true;button.textContent='Формирование PDF…';
+  const result=document.getElementById('pdfResult');
+  result.textContent='Подготавливаем отчёт из сохранённых данных аудита…';
   try{
+    if(!current)throw new Error('Сначала откройте аудит.');
     readMeta();
-    if(typeof window.html2pdf==='undefined'){
-      await new Promise((resolve,reject)=>{
-        const script=document.createElement('script');
-        script.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js';
-        script.onload=resolve;script.onerror=()=>reject(new Error('Не удалось загрузить модуль PDF. Проверьте интернет-соединение и повторите попытку.'));
-        document.head.appendChild(script);
-      });
-    }
-    div=document.createElement('div');div.id='reportPrint';
-    div.style.cssText='position:absolute;left:0;top:0;z-index:99999;width:760px;max-width:none;overflow:visible;background:#fff;color:#171717;padding:24px;font:12px/1.45 Arial,sans-serif;box-sizing:border-box;display:block;visibility:visible;opacity:1;';
-    div.innerHTML=reportHtml();document.body.appendChild(div);
-    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-    await Promise.all([...div.querySelectorAll('img')].map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=r;im.onerror=r})));
-    await new Promise(resolve=>setTimeout(resolve,700));
-    if(!div.textContent.trim()) throw new Error('Отчёт пустой: нет данных для формирования.');
+    await putAudit();
+    const total=questionsData.sections.reduce((n,s)=>n+s.questions.length,0);
+    if(!total)throw new Error('Не удалось загрузить вопросы аудита. Обновите приложение.');
+    const pdfMake=await ensurePdfMake();
+    const definition=buildAuditPdfDefinition();
+    if(!definition.content||definition.content.length<4)throw new Error('В отчёте нет содержимого.');
     const filename=`Hardees-Audit-${(current.restaurant||'Restaurant').replace(/[^a-z0-9а-яё_-]/gi,'_')}-${current.date||new Date().toISOString().slice(0,10)}.pdf`;
-    const worker=window.html2pdf().set({
-      margin:[10,9,12,9],filename,
-      image:{type:'jpeg',quality:0.88},
-      html2canvas:{scale:1.35,useCORS:true,allowTaint:true,backgroundColor:'#ffffff',logging:false,windowWidth:800,windowHeight:Math.max(1000,div.scrollHeight)},
-      jsPDF:{unit:'mm',format:'a4',orientation:'portrait'},
-      pagebreak:{mode:['css','legacy'],avoid:['.qcard']}
-    }).from(div).toPdf();
-    const blob=await worker.get('pdf').then(pdf=>pdf.output('blob'));
-    div.remove();div=null;
-    const file=new File([blob],filename,{type:'application/pdf'});
-    if(navigator.share && navigator.canShare && navigator.canShare({files:[file]})){
-      await navigator.share({files:[file],title:'Отчёт аудита Hardee’s'});
-    }else{
-      const url=URL.createObjectURL(blob);
-      const link=document.createElement('a');link.href=url;link.download=filename;link.textContent='Скачать PDF';
-      link.style.cssText='position:fixed;z-index:99999;left:16px;right:16px;bottom:20px;padding:16px;background:#b5121b;color:white;text-align:center;border-radius:12px;font-weight:bold;text-decoration:none;';
-      document.body.appendChild(link);link.click();
-      setTimeout(()=>{URL.revokeObjectURL(url);link.remove()},60000);
-      alert('PDF сформирован. Если файл не скачался автоматически, нажмите появившуюся кнопку «Скачать PDF».');
-    }
-  }catch(e){console.error('PDF generation error:',e);alert('Не удалось сформировать PDF: '+(e&&e.message?e.message:'неизвестная ошибка')+'\nПроверьте интернет и попробуйте ещё раз.');}
-  finally{if(div)div.remove();button.disabled=false;button.textContent=original;}
+    const blob=await blobFromPdf(pdfMake.createPdf(definition));
+    if(!blob||blob.size<1200)throw new Error(`PDF получился подозрительно маленьким (${blob?blob.size:0} байт). Файл не сохранён.`);
+    const header=await blob.slice(0,5).text();
+    if(header!=='%PDF-')throw new Error('PDF-модуль вернул файл неверного формата.');
+    showPdfResult(blob,filename);
+    result.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }catch(e){
+    console.error('PDF generation error:',e);
+    result.textContent='Ошибка формирования PDF: '+(e&&e.message?e.message:'неизвестная ошибка');
+    alert('Не удалось сформировать PDF: '+(e&&e.message?e.message:'неизвестная ошибка')+'\nПроверьте подключение к интернету и попробуйте ещё раз.');
+  }finally{
+    button.disabled=false;button.textContent=original;
+  }
 }
 function mailDraft(){readMeta();let recipients=document.getElementById('recipients').value.split(/[;,\n]/).map(x=>x.trim()).filter(Boolean);let subject=encodeURIComponent((defaultSettings().subject||document.getElementById('mailSubject').value)+' — '+current.restaurant+' — '+current.date);let body=encodeURIComponent(`Добрый день!\n\nНаправляю результаты аудита ресторана ${current.restaurant} от ${current.date}.\nИтоговая оценка: ${calc().pct.toFixed(1)}% (${calc().grade}).\n\nPDF-отчёт необходимо прикрепить вручную после сохранения через «Сформировать PDF».`);location.href=`mailto:${recipients.join(',')}?subject=${subject}&body=${body}`}
 async function finalize(){readMeta();current.signerName=document.getElementById('signerName').value;if(!current.signerName.trim()||!current.signature){alert('Для завершения аудита укажите ФИО менеджера и добавьте его подпись.');return}if(!confirm('Завершить аудит? После этого он будет отмечен как финальный.'))return;current.status='final';current.finalizedAt=new Date().toISOString();await putAudit();updateStats();document.getElementById('auditStatus').textContent='Завершён';alert('Аудит завершён. Теперь сформируйте PDF и отправьте его получателям.');}
